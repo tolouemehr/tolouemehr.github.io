@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tolou-mehr.pages.dev/sitemap.xml
+Sitemap: https://masoodbayat809-boop.github.io/sitemap.xml
