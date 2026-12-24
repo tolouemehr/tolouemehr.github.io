@@ -31,6 +31,8 @@
         "url": "https://tolouemehr.github.io/",
         "image": ["https://tolouemehr.github.io/tolou_hero_real.jpg", "https://tolouemehr.github.io/tolou_building.jpg"],
         "description": "مرکز ترک اعتیاد با مجوز بهزیستی در ملایر از سال ۱۳۸۹. سم‌زدایی، مشاوره رایگان و پذیرش شبانه‌روزی.",
+        "sameAs": ["https://wa.me/989388650500", "https://t.me/+989388650500"],
+        "contactPoint": {"@type": "ContactPoint", "telephone": "+98-938-865-0500", "contactType": "customer service", "areaServed": "IR", "availableLanguage": ["fa"]},
         "telephone": ["+989388650500", "+989381889037", "+989185470500", "+988132228101"],
         "address": {
           "@type": "PostalAddress",
@@ -431,6 +433,18 @@
       .x-foot__nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 999px; font-size: 14px; text-decoration: none; color: var(--x-ink2); border: 1px solid var(--x-line-faint); }
       .x-foot__nav a:hover { color: var(--x-accent-text); border-color: var(--x-line); }
 
+
+      /* ===== WhatsApp / Telegram ===== */
+      .x-social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+      .x-soc { flex: 1 1 130px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none; color: #fff; }
+      .x-soc .x-ico { width: 20px; height: 20px; }
+      .x-soc--wa { background: #1FAF5A; } .x-soc--wa:hover { background: #179a4d; }
+      .x-soc--tg { background: #229ED9; } .x-soc--tg:hover { background: #1b8cc2; }
+      .x-float { position: fixed; z-index: 50; left: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
+      .x-float__b { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; color: #fff; box-shadow: 0 10px 26px -8px rgba(0,0,0,.45); }
+      .x-float__b .x-ico { width: 28px; height: 28px; }
+      @media (max-width: 760px) { .x-float { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); left: 22px; } }
+
       /* ===== Floating call button (phones) ===== */
       .x-fab { display: none; }
       @media (max-width: 760px) {
@@ -475,7 +489,7 @@
     <div class="page" id="top">
       <div class="x-topbar" aria-label="شماره‌های تماس">
         <span>پذیرش و مشاوره شبانه‌روزی</span>
-        <a href="tel:09388650500"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>تلفن تماس / موبایل: <span class="x-num">۰۹۳۸۸۶۵۰۵۰۰</span></a>
+        <a href="tel:+989388650500"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>تلفن تماس / موبایل: <span class="x-num">۰۹۳۸۸۶۵۰۵۰۰</span></a>
       </div>
 
       <div class="x-navwrap">
@@ -496,7 +510,7 @@
             </ul>
           </nav>
           <div class="x-nav__tools">
-            <a class="x-btn x-btn--gold x-nav__call" href="tel:09388650500">تماس فوری</a>
+            <a class="x-btn x-btn--gold x-nav__call" href="tel:+989388650500">تماس فوری</a>
             <button class="x-iconbtn x-theme" id="x-theme" type="button" aria-label="تغییر به حالت روشن">
               <svg class="x-ico x-ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
               <svg class="x-ico x-ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -523,7 +537,7 @@
           <li><a href="#faq" style="--i: 8">سوالات</a></li>
           <li><a href="#contact" style="--i: 9">تماس</a></li>
         </ul>
-        <div class="x-menu__foot"><a class="x-btn x-btn--gold" href="tel:09388650500">تماس: <span class="x-num">۰۹۳۸۸۶۵۰۵۰۰</span></a></div>
+        <div class="x-menu__foot"><a class="x-btn x-btn--gold" href="tel:+989388650500">تماس: <span class="x-num">۰۹۳۸۸۶۵۰۵۰۰</span></a></div>
       </div>
 
       <main id="main">
@@ -537,7 +551,7 @@
               <p class="x-hero__lead">موسسه طلوع مهر از سال ۱۳۸۹ با مجوز رسمی بهزیستی در ملایر فعال است.</p>
               <p class="x-hero__sub">مرکز ترک اعتیاد و بهبودی در ملایر؛ جایی برای یک طلوع تازه، با احترام، آرامش و رازداری کامل.</p>
               <div class="x-hero__ctas">
-                <a class="x-btn x-btn--gold" href="tel:09388650500"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>تماس فوری</a>
+                <a class="x-btn x-btn--gold" href="tel:+989388650500"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>تماس فوری</a><div class="x-social"><a class="x-soc x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg>واتساپ</a><a class="x-soc x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg>تلگرام</a></div>
                 <a class="x-btn x-btn--ghost" href="#consult">مشاوره رایگان</a>
               </div>
               <ul class="x-hero__meta">
@@ -549,7 +563,7 @@
             <aside class="x-hero__card" aria-label="تماس فوری">
               <p class="x-hero__card-head">پذیرش و مشاوره شبانه‌روزی</p>
               <p class="x-hero__card-label">تلفن تماس / موبایل</p>
-              <a class="x-hero__card-phone x-num" href="tel:09388650500">۰۹۳۸۸۶۵۰۵۰۰</a><a class="x-num" href="tel:09381889037" style="display:block;color:inherit;margin-top:4px">۰۹۳۸۱۸۸۹۰۳۷</a><a class="x-num" href="tel:09185470500" style="display:block;color:inherit;margin-top:4px">۰۹۱۸۵۴۷۰۵۰۰</a><a class="x-num" href="tel:08132228101" style="display:block;color:inherit;margin-top:4px">۰۸۱۳۲۲۲۸۱۰۱</a>
+              <a class="x-hero__card-phone x-num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a><a class="x-num" href="tel:+989381889037" style="display:block;color:inherit;margin-top:4px">۰۹۳۸۱۸۸۹۰۳۷</a><a class="x-num" href="tel:+989185470500" style="display:block;color:inherit;margin-top:4px">۰۹۱۸۵۴۷۰۵۰۰</a><a class="x-num" href="tel:+988132228101" style="display:block;color:inherit;margin-top:4px">۰۸۱۳۲۲۲۸۱۰۱</a>
               <p>تماس با ما اولین قدم است؛ گفت‌وگو محرمانه و بی‌قضاوت است.</p>
             </aside>
           </div>
@@ -710,8 +724,9 @@
               <div class="x-callcard x-reveal" style="--d: 0.1s">
                 <h3>همین حالا تماس بگیرید</h3>
                 <p>پذیرش و مشاوره شبانه‌روزی</p>
-                <a class="x-callcard__phone" href="tel:09388650500"><small>تلفن تماس / موبایل</small><b class="x-num x-gold">۰۹۳۸۸۶۵۰۵۰۰</b></a><a class="x-num" href="tel:09381889037" style="display:block;color:inherit;margin-top:4px">۰۹۳۸۱۸۸۹۰۳۷</a><a class="x-num" href="tel:09185470500" style="display:block;color:inherit;margin-top:4px">۰۹۱۸۵۴۷۰۵۰۰</a><a class="x-num" href="tel:08132228101" style="display:block;color:inherit;margin-top:4px">۰۸۱۳۲۲۲۸۱۰۱</a>
-                <a class="x-btn x-btn--gold" href="tel:09388650500">تماس فوری</a>
+                <a class="x-callcard__phone" href="tel:+989388650500"><small>تلفن تماس / موبایل</small><b class="x-num x-gold">۰۹۳۸۸۶۵۰۵۰۰</b></a><a class="x-num" href="tel:+989381889037" style="display:block;color:inherit;margin-top:4px">۰۹۳۸۱۸۸۹۰۳۷</a><a class="x-num" href="tel:+989185470500" style="display:block;color:inherit;margin-top:4px">۰۹۱۸۵۴۷۰۵۰۰</a><a class="x-num" href="tel:+988132228101" style="display:block;color:inherit;margin-top:4px">۰۸۱۳۲۲۲۸۱۰۱</a>
+                <a class="x-btn x-btn--gold" href="tel:+989388650500">تماس فوری</a>
+                <div class="x-social"><a class="x-soc x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg>واتساپ</a><a class="x-soc x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg>تلگرام</a></div>
               </div>
             </div>
           </div>
@@ -742,12 +757,13 @@
             <div class="x-contact">
               <div class="x-info x-reveal">
                 <dl>
-                  <div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:09388650500">۰۹۳۸۸۶۵۰۵۰۰</a></dd></div><div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:09381889037">۰۹۳۸۱۸۸۹۰۳۷</a></dd></div><div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:09185470500">۰۹۱۸۵۴۷۰۵۰۰</a></dd></div><div class="x-info__row"><dt>تلفن دفتر</dt><dd><a class="x-num" href="tel:08132228101">۰۸۱۳۲۲۲۸۱۰۱</a></dd></div>
+                  <div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a></dd></div><div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a></dd></div><div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a></dd></div><div class="x-info__row"><dt>تلفن دفتر</dt><dd><a class="x-num" href="tel:+988132228101">۰۸۱۳۲۲۲۸۱۰۱</a></dd></div>
                   <div class="x-info__row"><dt>شنبه تا پنج‌شنبه</dt><dd>شبانه‌روزی</dd></div>
                   <div class="x-info__row"><dt>جمعه</dt><dd>۸ صبح تا ۱۲ شب</dd></div>
                 </dl>
                 <p class="x-info__addr"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>آدرس: ملایر، میدان نیروی انتظامی، کوچه کمپ</p>
-                <a class="x-btn x-btn--gold" href="tel:09388650500">تماس فوری</a>
+                <a class="x-btn x-btn--gold" href="tel:+989388650500">تماس فوری</a>
+                <div class="x-social"><a class="x-soc x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg>واتساپ</a><a class="x-soc x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg>تلگرام</a></div>
               </div>
               <div class="x-mapcard x-reveal" style="--d: 0.1s">
                 <figure class="map" aria-label="موقعیت موسسه طلوع مهر">
@@ -763,7 +779,7 @@
       <footer class="x-foot">
         <div class="x-wrap x-foot__grid">
           <a class="x-brand" href="#top"><span class="x-brand__mark" aria-hidden="true">ط</span>موسسه طلوع مهر ملایر</a>
-          <p>© موسسه طلوع مهر (کمپ شهرام) – ملایر · تلفن‌ها: <a class="x-num" href="tel:09388650500">۰۹۳۸۸۶۵۰۵۰۰</a> · <a class="x-num" href="tel:09381889037">۰۹۳۸۱۸۸۹۰۳۷</a> · <a class="x-num" href="tel:09185470500">۰۹۱۸۵۴۷۰۵۰۰</a> · <a class="x-num" href="tel:08132228101">۰۸۱۳۲۲۲۸۱۰۱</a></p>
+          <p>© موسسه طلوع مهر (کمپ شهرام) – ملایر · تلفن‌ها: <a class="x-num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a> · <a class="x-num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a> · <a class="x-num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a> · <a class="x-num" href="tel:+988132228101">۰۸۱۳۲۲۲۸۱۰۱</a> · <a href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener">واتساپ</a> · <a href="https://t.me/+989388650500" target="_blank" rel="noopener">تلگرام</a></p>
           <p>کمپ طلوع مهر، طلوع مهر ملایر و کمپ شهرام ملایر: مرکز ترک اعتیاد ملایر با مجوز بهزیستی؛ کمپ ترک اعتیاد ملایر و کمپ ترک اعتیاد همدان برای ترک اعتیاد ملایر و استان همدان.</p>
           <p class="x-foot__tags" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center"><span style="padding:3px 12px;border:1px solid var(--x-card-border);border-radius:999px;font-size:14px">#کمپ_در_ملایر</span><span style="padding:3px 12px;border:1px solid var(--x-card-border);border-radius:999px;font-size:14px">#کمپ_شهرام</span><span style="padding:3px 12px;border:1px solid var(--x-card-border);border-radius:999px;font-size:14px">#موسسه_طلوع_مهر</span><span style="padding:3px 12px;border:1px solid var(--x-card-border);border-radius:999px;font-size:14px">#کمپ_ترک_اعتیاد_ملایر</span></p>
           <nav class="x-foot__nav" aria-label="بازگشت به بخش‌ها">
@@ -772,7 +788,8 @@
         </div>
       </footer>
 
-      <a class="x-fab" href="tel:09388650500" aria-label="تماس فوری: ۰۹۳۸۸۶۵۰۵۰۰"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <div class="x-float"><a class="x-float__b x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener" aria-label="واتساپ ۰۹۳۸۸۶۵۰۵۰۰"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg></a><a class="x-float__b x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener" aria-label="تلگرام ۰۹۳۸۸۶۵۰۵۰۰"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg></a></div>
+      <a class="x-fab" href="tel:+989388650500" aria-label="تماس فوری: ۰۹۳۸۸۶۵۰۵۰۰"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
 
       <dialog class="x-lightbox" id="x-lightbox" aria-label="نمایش تصویر">
         <img id="x-lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
