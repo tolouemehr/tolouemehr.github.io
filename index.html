@@ -9,7 +9,7 @@
     <meta name="robots" content="index,follow" />
     <meta name="google-site-verification" content="izFz5TvtabI7OVKK7DGq8AUWceMLvyeOoRR5SxkHP7A" />
     <meta name="google-site-verification" content="2F6T9l2jjxk7heV2mesrXrSb2_AXevDoOMP9aU3Kq9Q" />
-    <meta name="theme-color" content="#0d0d0f" id="x-theme-color" />
+    <meta name="theme-color" content="#0a1120" id="x-theme-color" />
     <link rel="canonical" href="https://tolouemehr.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fa_IR" />
@@ -58,798 +58,798 @@
         try { var s = window.localStorage && localStorage.getItem("tolou-theme"); if (s === "light" || s === "dark") t = s; } catch (e) {}
         window.xTheme = t;
         document.documentElement.setAttribute("data-theme", t);
-        document.documentElement.classList.add("x-js");
+        document.documentElement.classList.add("x-js", "js");
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" />
-    <link rel="stylesheet" href="hark.css" />
-    <link rel="stylesheet" href="hark-map.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23d6b06c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' font-family='Tahoma' font-weight='700' fill='%231a1305'%3E%D8%B7%3C/text%3E%3C/svg%3E" />
+    <link rel="preload" href="fonts/Vazirmatn-FD-NL-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/Vazirmatn-FD-NL-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="img/hero-m.webp" type="image/webp" media="(max-width: 700px)" />
+    <link rel="preload" as="image" type="image/webp" imagesrcset="img/hero-1000.webp 1000w, img/hero-1600.webp 1600w" imagesizes="100vw" media="(min-width: 701px)" />
     <style>
-      /* ===== Theme tokens: dark luxury (default) and light calm ===== */
-      :root {
-        --sans: "Vazirmatn", Tahoma, system-ui, sans-serif;
-        --x-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-        --x-max: 1200px;
-        --x-pad: clamp(18px, 4vw, 40px);
-      }
-      :root[data-theme="dark"] {
-        --x-bg: #0d0d0f; --x-bg2: #16161a; --x-bg3: #1e1e23;
-        --x-ink: #f4ede0; --x-ink2: #bdb5a7; --x-ink3: #938c80;
-        --x-accent: #c9a45c; --x-accent2: #e6c98a; --x-accent-text: #e2c27f;
-        --x-grad: linear-gradient(135deg, #b48c45 0%, #c9a45c 38%, #e6c98a 100%);
-        --x-grad-text: linear-gradient(120deg, #c9a45c 0%, #f0d9a4 50%, #c9a45c 100%);
-        --x-on-accent: #16120a;
-        --x-fill: #c9a45c;
-        --x-glass: rgba(28, 28, 33, 0.55); --x-glass-strong: rgba(16, 16, 19, 0.78);
-        --x-card-border: rgba(230, 201, 138, 0.14);
-        --x-line: rgba(201, 164, 92, 0.32); --x-line-faint: rgba(244, 237, 224, 0.08);
-        --x-glow: 0 0 0 1px rgba(230, 201, 138, 0.4), 0 22px 60px -18px rgba(201, 164, 92, 0.42);
-        --x-shadow: 0 24px 60px -26px rgba(0, 0, 0, 0.85);
-        --x-ambient: radial-gradient(60% 40% at 85% 0%, rgba(201, 164, 92, 0.08), transparent 70%), radial-gradient(50% 35% at 0% 60%, rgba(201, 164, 92, 0.05), transparent 70%);
-        --x-hero-scrim: linear-gradient(to top, rgba(9, 9, 11, 0.97) 0%, rgba(9, 9, 11, 0.72) 38%, rgba(9, 9, 11, 0.42) 70%, rgba(9, 9, 11, 0.6) 100%);
-        --text-primary: var(--x-ink); --text-secondary: var(--x-ink2);
-        --fill-primary-on: var(--x-bg); --fill-tertiary: var(--x-bg3);
-        --stroke-primary: var(--x-line); --stroke-secondary: var(--x-line-faint);
-        --map-land: #1b1b20; --map-road: #2e2e35;
-      }
-      :root[data-theme="light"] {
-        --x-bg: #faf8f3; --x-bg2: #f0f2ec; --x-bg3: #e6ece4;
-        --x-ink: #13201f; --x-ink2: #44524f; --x-ink3: #5b6865;
-        --x-accent: #1f8a8a; --x-accent2: #3fb5b0; --x-accent-text: #15706f; --x-sage: #8fae8b;
-        --x-grad: linear-gradient(135deg, #125d5c 0%, #17706f 60%, #1b7a78 100%);
-        --x-fill: #17706f;
-        --x-grad-text: linear-gradient(120deg, #15706f 0%, #1f8a8a 45%, #4f8f6a 100%);
-        --x-on-accent: #ffffff;
-        --x-glass: rgba(255, 255, 255, 0.66); --x-glass-strong: rgba(250, 248, 243, 0.82);
-        --x-card-border: rgba(31, 138, 138, 0.16);
-        --x-line: rgba(31, 138, 138, 0.3); --x-line-faint: rgba(19, 32, 31, 0.08);
-        --x-glow: 0 0 0 1px rgba(63, 181, 176, 0.45), 0 22px 50px -18px rgba(31, 138, 138, 0.35);
-        --x-shadow: 0 22px 50px -28px rgba(20, 60, 58, 0.35);
-        --x-ambient: radial-gradient(60% 40% at 85% 0%, rgba(63, 181, 176, 0.1), transparent 70%), radial-gradient(50% 35% at 0% 60%, rgba(143, 174, 139, 0.14), transparent 70%);
-        --x-hero-scrim: linear-gradient(to top, rgba(8, 26, 26, 0.94) 0%, rgba(8, 26, 26, 0.66) 40%, rgba(8, 26, 26, 0.38) 72%, rgba(8, 26, 26, 0.55) 100%);
-        --text-primary: var(--x-ink); --text-secondary: var(--x-ink2);
-        --fill-primary-on: var(--x-bg); --fill-tertiary: var(--x-bg3);
-        --stroke-primary: var(--x-line); --stroke-secondary: var(--x-line-faint);
-      }
+@font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-FD-NL-Regular.woff2") format("woff2");font-weight:300 500;font-style:normal;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-FD-NL-Bold.woff2") format("woff2");font-weight:600 900;font-style:normal;font-display:swap}
+:root{
+  --sans:"Vazirmatn",Tahoma,"Segoe UI",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.24,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --max:1180px;
+  --pad:clamp(18px,5vw,40px);
+  --r:22px;
+  --gold:#d6b06c;--gold2:#efd7a2;--gold3:#b8904a;
+  --wa:#1faf5a;--tg:#229ed9;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0a1120;--bg2:#0e1729;--bg3:#132036;
+  --surface:rgba(22,33,54,.62);--surface-solid:#141f34;
+  --ink:#f4ede1;--ink2:#c3bcb0;--ink3:#8f96a3;
+  --accent:#d6b06c;--accent-text:#e3c483;--on-accent:#1a1305;
+  --grad:linear-gradient(135deg,#b8904a 0%,#d6b06c 45%,#efd7a2 100%);
+  --grad-text:linear-gradient(120deg,#d2aa62 0%,#f3dfae 50%,#d2aa62 100%);
+  --line:rgba(214,176,108,.26);--line-faint:rgba(244,237,225,.08);
+  --card-border:rgba(239,215,162,.12);
+  --shadow:0 26px 60px -30px rgba(0,0,0,.85);
+  --glass:rgba(12,20,36,.72);
+  --hl:rgba(214,176,108,.10);
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f8f2e8;--bg2:#f1e8d9;--bg3:#e9dcc6;
+  --surface:rgba(255,252,246,.78);--surface-solid:#fffaf2;
+  --ink:#18202f;--ink2:#4a5161;--ink3:#6b6f78;
+  --accent:#b08537;--accent-text:#8a6422;--on-accent:#1a1305;
+  --grad:linear-gradient(135deg,#b8904a 0%,#cfa45a 45%,#e6c587 100%);
+  --grad-text:linear-gradient(120deg,#8a6422 0%,#b5873a 50%,#8a6422 100%);
+  --line:rgba(160,118,48,.28);--line-faint:rgba(24,32,47,.08);
+  --card-border:rgba(160,118,48,.16);
+  --shadow:0 24px 50px -30px rgba(70,50,20,.35);
+  --glass:rgba(250,245,236,.78);
+  --hl:rgba(176,133,55,.10);
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:88px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.95 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+html.locked,html.locked body{overflow:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3,p,dl,dd,figure,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit}
+::selection{background:var(--accent);color:var(--on-accent)}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gold{background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:var(--accent-text);-webkit-text-fill-color:transparent}
+.ico{width:20px;height:20px;flex:none}
+.skip{position:fixed;top:-60px;right:12px;z-index:200;padding:10px 16px;border-radius:12px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:700}
+.skip:focus{top:12px}
 
-      /* ===== Base ===== */
-      html { scroll-padding-top: 96px; }
-      body {
-        background: var(--x-bg); color: var(--x-ink);
-        font-family: var(--sans); font-size: 16px; line-height: 1.9; font-weight: 400;
-        transition: background-color 0.5s var(--x-ease), color 0.5s var(--x-ease);
-      }
-      body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--x-ambient); }
-      ::selection { background: var(--x-accent); color: var(--x-on-accent); }
-      :focus-visible { outline: 2px solid var(--x-accent2); outline-offset: 3px; }
-      .page { max-width: none; margin: 0; padding: 0; display: block; }
-      .x-wrap { max-width: var(--x-max); margin-inline: auto; padding-inline: var(--x-pad); }
-      .x-num { direction: ltr; unicode-bidi: isolate; display: inline-block; }
-      .x-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-      .x-gold { background: var(--x-grad-text); -webkit-background-clip: text; background-clip: text; color: var(--x-accent-text); -webkit-text-fill-color: transparent; }
-      .x-ico { width: 20px; height: 20px; flex: none; }
+/* ===== Buttons ===== */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:999px;border:1px solid transparent;text-decoration:none;cursor:pointer;font:700 16px/1.2 var(--sans);white-space:nowrap;transition:transform .45s var(--ease-out),opacity .3s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+@media (hover:hover){.btn:hover{transform:translateY(-2px)}}
+.btn--gold{background:var(--grad);color:var(--on-accent);box-shadow:0 14px 32px -14px rgba(214,176,108,.75),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn--wa{background:var(--wa);color:#fff;box-shadow:0 12px 28px -14px rgba(31,175,90,.8)}
+.btn--tg{background:var(--tg);color:#fff;box-shadow:0 12px 28px -14px rgba(34,158,217,.8)}
+.btn--ghost{color:#f4ede1;border-color:rgba(244,237,225,.32);background:rgba(10,17,32,.38);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.btn--line{color:var(--ink);border-color:var(--line);background:transparent}
+.socials{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 
-      /* Sections */
-      .x-sec { position: relative; padding-block: clamp(72px, 10vw, 128px); scroll-margin-top: 90px; }
-      .x-sec--alt { background: var(--x-bg2); }
-      .x-sec::before {
-        content: ""; position: absolute; top: 0; inset-inline: 8%; height: 1px;
-        background: linear-gradient(90deg, transparent, var(--x-line), transparent);
-      }
-      .x-head { display: grid; gap: 14px; max-width: 780px; margin-bottom: clamp(36px, 5vw, 60px); }
-      .x-eyebrow {
-        display: inline-flex; align-items: center; gap: 12px; margin: 0;
-        font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: var(--x-accent-text);
-      }
-      .x-eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--x-grad); }
-      .x-head h2 { font-size: clamp(28px, 4.2vw, 46px); font-weight: 700; line-height: 1.4; color: var(--x-ink); }
-      .x-sub { font-size: 17px; color: var(--x-ink2); }
-      .x-prose { display: grid; gap: 18px; max-width: 72ch; }
-      .x-prose p { font-size: 17px; line-height: 2.05; color: var(--x-ink2); }
+/* ===== Header ===== */
+.hdr{position:fixed;z-index:60;top:calc(env(safe-area-inset-top,0px) + 10px);inset-inline:10px;max-width:1240px;margin-inline:auto;display:flex;align-items:center;gap:10px;height:62px;padding:8px;padding-inline-start:12px;border-radius:20px;isolation:isolate}
+.hdr::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--glass);border:1px solid var(--card-border);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%)}
+.hdr::after{content:"";position:absolute;inset:0;z-index:-2;border-radius:inherit;box-shadow:var(--shadow);opacity:0;transition:opacity .5s var(--ease)}
+.hdr.is-scrolled::after{opacity:1}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.hdr::before{background:var(--surface-solid)}}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px;line-height:1.3;white-space:nowrap}
+.brand__mark{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:var(--on-accent);font-weight:800;font-size:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.brand small{display:block;font-size:12px;font-weight:400;color:var(--ink3)}
+.nav{margin-inline:auto;display:none}
+.nav ul{display:flex;gap:2px}
+.nav a{position:relative;display:inline-flex;align-items:center;min-height:40px;padding:6px 11px;border-radius:12px;color:var(--ink2);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;transition:color .3s}
+.nav a::after{content:"";position:absolute;inset-inline:11px;bottom:6px;height:2px;border-radius:2px;background:var(--grad);transform:scaleX(0);transition:transform .45s var(--ease-out)}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--ink)}
+.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.ibtn{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:14px;cursor:pointer;background:transparent;border:1px solid var(--card-border);color:var(--ink);transition:transform .4s var(--ease-out);-webkit-tap-highlight-color:transparent}
+.ibtn:active{transform:scale(.92)}
+.ibtn svg{transition:transform .6s var(--ease-out)}
+.theme:hover svg{transform:rotate(30deg)}
+:root[data-theme="dark"] .i-moon,:root[data-theme="light"] .i-sun{display:none}
+.hdr__call{display:none;min-height:44px;padding:8px 18px;font-size:14px}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;inset-inline:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+@media (min-width:600px){.hdr__call{display:inline-flex}}
+@media (min-width:1200px){.nav{display:block}.tools{margin-inline-start:0}.burger{display:none}.hdr{inset-inline:20px}}
 
-      /* Buttons */
-      .x-btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-        min-height: 52px; padding: 12px 28px; border-radius: 999px; text-decoration: none; cursor: pointer;
-        font: 600 16px/1.2 var(--sans); border: 1px solid transparent; white-space: nowrap;
-        transition: transform 0.35s var(--x-ease), box-shadow 0.35s var(--x-ease), background-color 0.35s var(--x-ease);
-      }
-      .x-btn--gold { background: var(--x-grad); color: var(--x-on-accent); box-shadow: 0 10px 30px -10px color-mix(in srgb, var(--x-accent) 70%, transparent); }
-      .x-btn--gold:hover { transform: translateY(-2px); box-shadow: 0 16px 40px -12px color-mix(in srgb, var(--x-accent) 85%, transparent); }
-      .x-btn--ghost { color: #f4ede0; border-color: rgba(244, 237, 224, 0.35); background: rgba(13, 13, 15, 0.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
-      .x-btn--ghost:hover { background: rgba(13, 13, 15, 0.75); transform: translateY(-2px); }
-      .x-btn--line { color: var(--x-ink); border-color: var(--x-line); background: transparent; }
-      .x-btn--line:hover { border-color: var(--x-accent); color: var(--x-accent-text); }
+/* ===== Mobile menu ===== */
+.menu{position:fixed;inset:0;z-index:100;display:grid;grid-template-rows:auto 1fr auto;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 18px) var(--pad) calc(env(safe-area-inset-bottom,0px) + 22px);background:var(--bg);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility 0s .4s}
+.menu.is-open{opacity:1;visibility:visible;transition:opacity .4s var(--ease),visibility 0s}
+.menu__top{display:flex;align-items:center;justify-content:space-between}
+.menu__list{align-self:center}
+.menu__list a{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:6px 2px;border-bottom:1px solid var(--line-faint);color:var(--ink);text-decoration:none;font-size:21px;font-weight:700;opacity:0;transform:translate3d(-18px,0,0);transition:opacity .5s var(--ease-out),transform .6s var(--ease-out)}
+.menu__list a::after{content:"";width:8px;height:8px;border-left:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg)}
+.menu__list a[aria-current="true"]{color:var(--accent-text)}
+.menu.is-open .menu__list a{opacity:1;transform:none;transition-delay:calc(80ms + var(--i)*35ms)}
+.menu__foot{display:grid;gap:10px}
+.close span{position:relative;width:18px;height:18px}
+.close span::before,.close span::after{content:"";position:absolute;top:8px;inset-inline:0;height:2px;border-radius:2px;background:currentColor;transform:rotate(45deg)}
+.close span::after{transform:rotate(-45deg)}
 
-      /* ===== Top strip ===== */
-      .x-topbar {
-        display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 20px;
-        padding: 4px var(--x-pad); font-size: 13px; color: var(--x-ink2);
-        background: var(--x-bg2); border-bottom: 1px solid var(--x-line-faint);
-      }
-      .x-topbar a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--x-ink); text-decoration: none; font-weight: 500; }
-      .x-topbar a:hover { color: var(--x-accent-text); }
-      .x-topbar .x-ico { width: 15px; height: 15px; color: var(--x-accent); }
+/* ===== Hero ===== */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#f4ede1;background:#0a1120;min-height:100vh;min-height:100svh;display:grid;align-items:end}
+.hero__media{position:absolute;inset:-6% 0 -6%;z-index:-2;will-change:transform}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.js .hero__media img{animation:heroZoom 2.4s var(--ease-out) both}
+@keyframes heroZoom{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:scale(1)}}
+.hero__scrim{position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,13,25,.96) 0%,rgba(8,13,25,.78) 30%,rgba(8,13,25,.3) 62%,rgba(8,13,25,.12) 80%,rgba(8,13,25,.5) 100%),radial-gradient(80% 50% at 85% 20%,rgba(214,176,108,.18),transparent 70%)}
+.hero__inner{width:100%;max-width:var(--max);margin-inline:auto;padding:120px var(--pad) 40px;display:grid;gap:30px}
+.hero__copy{display:grid;gap:16px;justify-items:start}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:500;line-height:1.6;color:#f2ddae;border:1px solid rgba(239,215,162,.35);background:rgba(10,17,32,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.badge::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--gold2);box-shadow:0 0 10px var(--gold2)}
+.hero h1{font-size:clamp(38px,10.5vw,78px);font-weight:800;line-height:1.25;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 .gold{background:linear-gradient(120deg,#d2aa62 0%,#f6e4b7 45%,#d2aa62 100%);-webkit-background-clip:text;background-clip:text;color:#efd7a2;-webkit-text-fill-color:transparent}
+.hero__sub{display:flex;align-items:center;gap:14px;font-size:clamp(19px,4.6vw,26px);font-weight:700;color:#f4ede1;margin-top:-4px}
+.hero__sub::before{content:"";width:34px;height:2px;border-radius:2px;background:var(--grad)}
+.hero__ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:520px;margin-top:8px}
+.hero__ctas .btn--gold,.hero__ctas .btn--ghost{grid-column:1/-1}
+.hero__meta{display:flex;flex-wrap:wrap;gap:8px}
+.hero__meta li{padding:5px 12px;border-radius:999px;font-size:13px;color:rgba(244,237,225,.86);background:rgba(244,237,225,.07);border:1px solid rgba(244,237,225,.12)}
+.hcard{display:grid;gap:4px;padding:22px;border-radius:24px;background:rgba(12,20,36,.55);border:1px solid rgba(239,215,162,.2);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 30px 70px -30px rgba(0,0,0,.9);max-width:520px}
+.hcard__head{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--gold2)}
+.hcard__head::before{content:"";width:8px;height:8px;border-radius:50%;background:#5fd08f;box-shadow:0 0 0 4px rgba(95,208,143,.18)}
+.hcard__label{font-size:13px;color:rgba(244,237,225,.7);margin-top:6px}
+.hcard__main{font-size:clamp(28px,7vw,34px);font-weight:800;color:#fff;text-decoration:none;letter-spacing:.02em;line-height:1.5}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.phones a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 10px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;color:#f4ede1;background:rgba(244,237,225,.06);border:1px solid rgba(244,237,225,.1);transition:transform .4s var(--ease-out)}
+.phones a:active{transform:scale(.97)}
+.hcard__note{margin-top:12px;padding-top:12px;border-top:1px solid rgba(239,215,162,.16);font-size:14px;color:rgba(244,237,225,.75)}
+.scroll-cue{display:none}
+@media (min-width:960px){
+  .hero__inner{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:end;padding-top:150px;padding-bottom:80px;gap:48px}
+  .hero h1{font-size:clamp(44px,4.9vw,64px)}
+  .hcard{padding:28px}
+  .hero__ctas{display:flex;flex-wrap:wrap;max-width:none;width:auto}
+}
+/* hero entrance */
+.js .hero__copy>*,.js .hcard{animation:rise 1.1s var(--ease-out) both}
+.js .hero__copy>:nth-child(2){animation-delay:.12s}
+.js .hero__copy>:nth-child(3){animation-delay:.22s}
+.js .hero__copy>:nth-child(4){animation-delay:.32s}
+.js .hero__copy>:nth-child(5){animation-delay:.42s}
+.js .hcard{animation-delay:.5s}
+@keyframes rise{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
 
-      /* ===== Sticky glass nav ===== */
-      .x-navwrap { position: sticky; top: 0; z-index: 40; height: 0; padding-inline: clamp(10px, 2.5vw, 28px); }
-      .x-nav {
-        display: flex; align-items: center; gap: 12px; max-width: 1280px; margin: 12px auto 0;
-        padding: 7px; padding-inline-start: 12px; border-radius: 999px;
-        background: var(--x-glass-strong); border: 1px solid var(--x-card-border);
-        -webkit-backdrop-filter: blur(20px) saturate(140%); backdrop-filter: blur(20px) saturate(140%);
-        box-shadow: var(--x-shadow);
-        transition: background-color 0.4s var(--x-ease);
-      }
-      .x-brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--x-ink); text-decoration: none; font-weight: 700; font-size: 15px; white-space: nowrap; }
-      .x-brand__mark {
-        flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
-        background: var(--x-grad); color: var(--x-on-accent); font-weight: 800; font-size: 17px;
-        box-shadow: 0 0 0 3px color-mix(in srgb, var(--x-accent) 18%, transparent);
-      }
-      .x-nav__list { display: flex; align-items: center; gap: 2px; margin: 0 auto; padding: 0; list-style: none; }
-      .x-nav__item {
-        display: inline-flex; align-items: center; min-height: 40px; padding: 6px 11px; border-radius: 999px;
-        color: var(--x-ink2); text-decoration: none; font-size: 14px; font-weight: 500; white-space: nowrap;
-        transition: color 0.3s var(--x-ease), background-color 0.3s var(--x-ease);
-      }
-      .x-nav__item:hover { color: var(--x-ink); background: color-mix(in srgb, var(--x-accent) 10%, transparent); }
-      .x-nav__item[aria-current="true"] { color: var(--x-accent-text); background: color-mix(in srgb, var(--x-accent) 15%, transparent); }
-      .x-nav__tools { display: flex; align-items: center; gap: 8px; flex: none; }
-      .x-iconbtn {
-        display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; cursor: pointer; padding: 0;
-        color: var(--x-ink); background: transparent; border: 1px solid var(--x-card-border);
-        transition: border-color 0.3s var(--x-ease), color 0.3s var(--x-ease), transform 0.4s var(--x-ease);
-      }
-      .x-iconbtn:hover { border-color: var(--x-accent); color: var(--x-accent-text); }
-      .x-theme:hover svg { transform: rotate(25deg); }
-      .x-theme svg { transition: transform 0.5s var(--x-ease); }
-      :root[data-theme="dark"] .x-ico-moon, :root[data-theme="light"] .x-ico-sun { display: none; }
-      .x-nav__call { min-height: 44px; padding: 8px 18px; font-size: 14px; }
-      .x-burger { display: none; }
-      .x-burger span, .x-burger span::before, .x-burger span::after { display: block; width: 18px; height: 1.5px; border-radius: 2px; background: currentColor; position: relative; }
-      .x-burger span::before, .x-burger span::after { content: ""; position: absolute; inset-inline: 0; }
-      .x-burger span::before { top: -6px; }
-      .x-burger span::after { top: 6px; }
-      @media (max-width: 1239px) {
-        .x-nav__list { display: none; }
-        .x-burger { display: inline-grid; }
-        .x-nav { justify-content: space-between; }
-      }
-      @media (max-width: 520px) { .x-nav__call { display: none; } }
+/* ===== Sections ===== */
+.sec{position:relative;padding-block:clamp(76px,11vw,132px)}
+.sec--alt{background:var(--bg2)}
+.head{display:grid;gap:12px;max-width:760px;margin-bottom:clamp(34px,5vw,56px)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:700;color:var(--accent-text)}
+.eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--grad)}
+.head h2{font-size:clamp(27px,6.6vw,46px);font-weight:800;line-height:1.45;text-wrap:balance}
+.lead{font-size:17px;color:var(--ink2)}
+.prose{display:grid;gap:16px;max-width:68ch}
+.prose p{font-size:17px;line-height:2.05;color:var(--ink2)}
+.quote{position:relative;padding:20px 22px;border-radius:18px;background:var(--hl);border-inline-start:3px solid var(--accent);font-size:18px;font-weight:700;line-height:1.9;color:var(--ink)}
 
-      /* Full-screen menu */
-      .x-menu {
-        position: fixed; inset: 0; z-index: 100; display: none; grid-template-rows: auto 1fr auto; gap: 16px;
-        padding: calc(env(safe-area-inset-top, 0px) + 18px) var(--x-pad) calc(env(safe-area-inset-bottom, 0px) + 24px);
-        background: color-mix(in srgb, var(--x-bg) 94%, transparent);
-        -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); overflow-y: auto;
-      }
-      .x-menu.is-open { display: grid; animation: x-fade 0.35s var(--x-ease) both; }
-      .x-menu__top { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-      .x-menu__list { align-self: center; display: grid; margin: 0; padding: 0; list-style: none; }
-      .x-menu__list a {
-        display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 8px 4px;
-        color: var(--x-ink); text-decoration: none; font-size: clamp(20px, 5vw, 26px); font-weight: 600;
-        border-bottom: 1px solid var(--x-line-faint);
-      }
-      .x-menu__list a::after { content: "‹"; color: var(--x-accent); font-weight: 300; }
-      .x-menu__list a[aria-current="true"] { color: var(--x-accent-text); }
-      .x-menu.is-open .x-menu__list a { animation: x-slide 0.55s var(--x-ease) both; animation-delay: calc(60ms + var(--i) * 40ms); }
-      .x-menu__foot { display: flex; justify-content: center; }
-      .x-close span { position: relative; width: 18px; height: 18px; }
-      .x-close span::before, .x-close span::after { content: ""; position: absolute; top: 8px; inset-inline: 0; height: 1.5px; border-radius: 2px; background: currentColor; transform: rotate(45deg); }
-      .x-close span::after { transform: rotate(-45deg); }
-      body.x-locked { overflow: hidden; }
-      @media (min-width: 1240px) { .x-menu { display: none !important; } }
-      @keyframes x-fade { from { opacity: 0; } to { opacity: 1; } }
-      @keyframes x-slide { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
+/* reveal */
+.js .rv{opacity:0;transform:translate3d(0,28px,0);transition:opacity .9s var(--ease-out),transform 1.1s var(--ease-out);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv--img{transform:translate3d(0,0,0) scale(.97)}
 
-      /* ===== Hero ===== */
-      .x-hero { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: hidden; isolation: isolate; color: #f4ede0; background: #0d0d0f; }
-      .x-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; animation: x-zoom 20s var(--x-ease) both; }
-      .x-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--x-hero-scrim); }
-      .x-hero::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--x-accent), transparent); opacity: 0.6; }
-      @keyframes x-zoom { from { transform: scale(1.1); } to { transform: scale(1); } }
-      .x-hero__inner {
-        width: 100%; max-width: var(--x-max); margin-inline: auto; padding: 150px var(--x-pad) clamp(56px, 9vh, 104px);
-        display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: end;
-      }
-      .x-hero__copy { display: grid; gap: 22px; }
-      .x-hero__badge {
-        justify-self: start; display: inline-flex; align-items: center; gap: 10px; padding: 7px 16px; border-radius: 999px;
-        font-size: 13px; font-weight: 500; color: #f0dcae; border: 1px solid rgba(230, 201, 138, 0.4); background: rgba(13, 13, 15, 0.45);
-        -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-      }
-      .x-hero__badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #e6c98a; box-shadow: 0 0 10px #e6c98a; }
-      .x-hero h1 { font-size: clamp(34px, 6vw, 72px); font-weight: 800; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; }
-      .x-hero h1 .x-gold { background: linear-gradient(120deg, #c9a45c 0%, #f3dfaf 50%, #c9a45c 100%); -webkit-background-clip: text; background-clip: text; color: #e6c98a; }
-      .x-hero h1 .x-sep { font-weight: 200; color: rgba(230, 201, 138, 0.7); margin-inline: 0.15em; }
-      .x-hero__lead { font-size: clamp(17px, 1.9vw, 21px); font-weight: 500; color: #f4ede0; }
-      .x-hero__sub { font-size: 16px; color: rgba(244, 237, 224, 0.78); max-width: 56ch; }
-      .x-hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
-      .x-hero__meta { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; list-style: none; font-size: 14px; color: rgba(244, 237, 224, 0.78); }
-      .x-hero__meta li { display: inline-flex; align-items: center; gap: 8px; }
-      .x-hero__meta li::before { content: ""; width: 5px; height: 5px; transform: rotate(45deg); background: #e6c98a; }
-      .x-hero__card {
-        display: grid; gap: 14px; padding: 28px; border-radius: 26px;
-        background: rgba(18, 18, 22, 0.55); border: 1px solid rgba(230, 201, 138, 0.22);
-        -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); box-shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.9);
-      }
-      .x-hero__card-head { font-size: 13px; font-weight: 600; color: #e6c98a; display: flex; align-items: center; gap: 8px; }
-      .x-hero__card-head::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #5fd08f; box-shadow: 0 0 0 4px rgba(95, 208, 143, 0.18); }
-      .x-hero__card-label { font-size: 14px; color: rgba(244, 237, 224, 0.75); }
-      .x-hero__card-phone { font-size: clamp(26px, 3vw, 32px); font-weight: 700; color: #f4ede0; text-decoration: none; letter-spacing: 0.02em; }
-      .x-hero__card-phone:hover { color: #e6c98a; }
-      .x-hero__card p:last-child { font-size: 14px; color: rgba(244, 237, 224, 0.72); border-top: 1px solid rgba(230, 201, 138, 0.18); padding-top: 14px; }
-      .x-hero__credit { position: absolute; bottom: 14px; left: 18px; margin: 0; font-size: 12px; color: rgba(244, 237, 224, 0.75); background: rgba(0, 0, 0, 0.35); padding: 2px 10px; border-radius: 999px; }
-      @media (max-width: 899px) {
-        .x-hero__inner { grid-template-columns: minmax(0, 1fr); padding-top: 130px; }
-        .x-hero__card { max-width: 460px; }
-      }
+/* about */
+.about{display:grid;gap:34px;align-items:center}
+.photo{position:relative;border-radius:var(--r);overflow:hidden;background:var(--bg3);box-shadow:var(--shadow)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.about__photo{aspect-ratio:4/5;max-height:560px}
+.about__chip{position:absolute;inset-inline-start:14px;bottom:14px;padding:8px 14px;border-radius:14px;font-size:13px;font-weight:700;color:#f4ede1;background:rgba(10,17,32,.6);border:1px solid rgba(239,215,162,.25);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.stats{display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(38px,6vw,64px);border-radius:var(--r);border:1px solid var(--card-border);background:var(--surface);overflow:hidden}
+.stat{display:grid;gap:2px;padding:22px 14px;text-align:center}
+.stat:nth-child(even){border-inline-start:1px solid var(--line-faint)}
+.stat:nth-child(n+3){border-top:1px solid var(--line-faint)}
+.stat__fig{font-size:clamp(25px,6.4vw,40px);font-weight:800;line-height:1.5}
+.stat__label{font-size:14px;color:var(--ink2)}
+@media (min-width:900px){
+  .about{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .stat:nth-child(n+3){border-top:0}
+  .stat+.stat{border-inline-start:1px solid var(--line-faint)}
+}
 
-      /* ===== Stats ===== */
-      .x-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(40px, 6vw, 64px); border-radius: 26px; border: 1px solid var(--x-card-border); background: var(--x-glass); overflow: hidden; }
-      .x-stat { display: grid; gap: 6px; padding: clamp(22px, 3vw, 34px); text-align: center; }
-      .x-stat + .x-stat { border-inline-start: 1px solid var(--x-line-faint); }
-      .x-stat__fig { font-size: clamp(28px, 3.6vw, 42px); font-weight: 700; line-height: 1.3; }
-      .x-stat__label { font-size: 14px; color: var(--x-ink2); }
-      @media (max-width: 760px) {
-        .x-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        .x-stat:nth-child(3) { border-inline-start: 0; }
-        .x-stat:nth-child(n + 3) { border-top: 1px solid var(--x-line-faint); }
-      }
+/* cards */
+.cards{display:grid;gap:14px}
+@media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media (min-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{position:relative;display:grid;align-content:start;gap:10px;padding:26px 22px;border-radius:var(--r);background:var(--surface);border:1px solid var(--card-border);overflow:hidden;isolation:isolate}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 100% 0%,var(--hl),transparent 60%);opacity:0;transition:opacity .6s var(--ease)}
+.card::after{content:"";position:absolute;inset-inline:22px;top:0;height:2px;background:var(--grad);transform:scaleX(.18);transform-origin:right;opacity:.9;transition:transform .7s var(--ease-out)}
+@media (hover:hover){.card:hover::before{opacity:1}.card:hover::after{transform:scaleX(1)}}
+.card h3{font-size:19px;font-weight:800;line-height:1.6}
+.card p{font-size:15.5px;line-height:2;color:var(--ink2)}
+.card__num{font-size:15px;font-weight:800;color:var(--accent-text);letter-spacing:.04em}
+.card__ico{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;color:var(--accent-text);background:var(--hl);border:1px solid var(--card-border)}
+.card__ico svg{width:24px;height:24px}
+.card--row{grid-template-columns:auto 1fr;column-gap:16px}
+.card--row .card__ico{grid-row:span 2}
 
-      /* ===== Glass cards ===== */
-      .x-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
-      .x-card {
-        position: relative; display: grid; align-content: start; gap: 12px; padding: 32px 28px; border-radius: 26px;
-        background: var(--x-glass); border: 1px solid var(--x-card-border);
-        -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-        transition: transform 0.5s var(--x-ease), box-shadow 0.5s var(--x-ease), border-color 0.5s var(--x-ease);
-      }
-      .x-card::before { content: ""; position: absolute; top: 0; inset-inline: 28px; height: 1px; background: linear-gradient(90deg, transparent, var(--x-accent), transparent); opacity: 0; transition: opacity 0.5s var(--x-ease); }
-      .x-card:hover { transform: translateY(-5px); box-shadow: var(--x-glow); border-color: transparent; }
-      .x-card:hover::before { opacity: 1; }
-      .x-card__num { font-size: 15px; font-weight: 300; letter-spacing: 0.1em; color: var(--x-accent-text); }
-      .x-card__mark { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: var(--x-accent-text); border: 1px solid var(--x-line); background: color-mix(in srgb, var(--x-accent) 8%, transparent); }
-      .x-card__mark svg { width: 22px; height: 22px; }
-      .x-card h3 { font-size: 20px; font-weight: 700; line-height: 1.6; color: var(--x-ink); }
-      .x-card p { font-size: 15.5px; line-height: 2; color: var(--x-ink2); }
+/* steps */
+.steps{position:relative;display:grid;gap:14px;counter-reset:s}
+.steps::before{content:"";position:absolute;top:30px;bottom:30px;inset-inline-start:27px;width:2px;background:linear-gradient(to bottom,var(--accent),transparent);opacity:.5}
+.step{position:relative;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start}
+.step__num{position:relative;z-index:1;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:18px;font-weight:800;color:var(--on-accent);background:var(--grad);box-shadow:0 0 0 6px var(--bg2)}
+.step__body{padding:18px 20px;border-radius:var(--r);background:var(--surface);border:1px solid var(--card-border)}
+.step__eyebrow{font-size:13px;font-weight:700;color:var(--accent-text)}
+.step h3{font-size:18px;font-weight:800;line-height:1.6;margin-block:2px 6px}
+.step p{font-size:15.5px;color:var(--ink2);line-height:2}
+@media (min-width:1000px){
+  .steps{grid-template-columns:repeat(4,1fr);gap:20px}
+  .steps::before{top:27px;bottom:auto;inset-inline:12% 12%;width:auto;height:2px;background:linear-gradient(to left,var(--accent),rgba(214,176,108,.15))}
+  .step{grid-template-columns:1fr;justify-items:start}
+  .step__body{height:100%}
+}
 
-      /* ===== Admission steps ===== */
-      .x-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; counter-reset: none; }
-      .x-step { position: relative; display: grid; align-content: start; gap: 12px; padding: 30px 26px; border-radius: 26px; background: var(--x-glass); border: 1px solid var(--x-card-border); transition: transform 0.5s var(--x-ease), box-shadow 0.5s var(--x-ease); }
-      .x-step:hover { transform: translateY(-5px); box-shadow: var(--x-glow); }
-      .x-step__top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-      .x-step__num { font-size: 48px; font-weight: 300; line-height: 1; }
-      .x-step__eyebrow { font-size: 13px; font-weight: 600; color: var(--x-accent-text); }
-      .x-step h3 { font-size: 19px; font-weight: 700; line-height: 1.6; }
-      .x-step p { font-size: 15px; line-height: 2; color: var(--x-ink2); }
-      @media (max-width: 1023px) { .x-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-      @media (max-width: 599px) { .x-steps { grid-template-columns: minmax(0, 1fr); } }
+/* why */
+.why{display:grid;gap:12px}
+@media (min-width:760px){.why{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media (min-width:1100px){.why{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.why li{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:20px;background:var(--surface);border:1px solid var(--card-border)}
+.why__check{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:var(--on-accent)}
+.why__check svg{width:20px;height:20px}
+.why__text{display:grid;flex:1}
+.why__text b{font-size:17px;font-weight:800}
+.why__text small{font-size:14px;color:var(--ink2);line-height:1.8}
+.tag{flex:none;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;color:var(--accent-text);border:1px solid var(--line)}
 
-      /* ===== Why us ===== */
-      .x-why { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
-      .x-why li { display: flex; align-items: flex-start; gap: 16px; padding: 22px 24px; border-radius: 22px; border: 1px solid var(--x-card-border); background: var(--x-glass); transition: box-shadow 0.5s var(--x-ease), border-color 0.5s var(--x-ease); }
-      .x-why li:hover { box-shadow: var(--x-glow); border-color: transparent; }
-      .x-why__check { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--x-grad); color: var(--x-on-accent); }
-      .x-why__check svg { width: 18px; height: 18px; }
-      .x-why__text { display: grid; gap: 2px; flex: 1; }
-      .x-why__text b { font-size: 17px; font-weight: 600; }
-      .x-why__text small { font-size: 14px; color: var(--x-ink2); }
-      .x-tag { flex: none; align-self: center; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--x-accent-text); border: 1px solid var(--x-line); background: color-mix(in srgb, var(--x-accent) 12%, transparent); }
+/* space bento */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shot{position:relative;margin:0;border-radius:18px;overflow:hidden;background:var(--bg3);aspect-ratio:1}
+.shot--wide{grid-column:span 2;aspect-ratio:16/10}
+.shot button{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease-out)}
+@media (hover:hover){.shot:hover img{transform:scale(1.05)}}
+.shot figcaption{position:absolute;inset-inline:0;bottom:0;padding:34px 14px 12px;font-size:14px;font-weight:700;color:#fff;background:linear-gradient(to top,rgba(6,10,20,.82),transparent);pointer-events:none}
+@media (min-width:900px){
+  .bento{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+  .shot,.shot--wide{aspect-ratio:auto}
+  .shot--big{grid-column:span 2;grid-row:span 2}
+  .shot--wide,.shot--wide2{grid-column:span 2}
+}
 
-      /* ===== Space photos ===== */
-      .x-space { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
-      .x-shot { margin: 0; }
-      .x-shot button { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--x-card-border); border-radius: 26px; overflow: hidden; cursor: zoom-in; background: var(--x-bg3); aspect-ratio: 4 / 3; transition: box-shadow 0.5s var(--x-ease), border-color 0.5s var(--x-ease); }
-      .x-shot img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--x-ease); }
-      .x-shot button::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 8, 10, 0.78), transparent 55%); }
-      .x-shot button:hover { box-shadow: var(--x-glow); border-color: transparent; }
-      .x-shot button:hover img { transform: scale(1.05); }
-      .x-shot figcaption { position: relative; width: fit-content; margin-top: -50px; margin-inline-start: 16px; padding: 3px 14px; border-radius: 999px; z-index: 1; pointer-events: none; font-size: 15px; font-weight: 600; color: #f4ede0; background: rgba(10, 10, 12, 0.72); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
-      @media (max-width: 599px) { .x-space { grid-template-columns: minmax(0, 1fr); } }
+/* gallery (dynamic) */
+.masonry{columns:2 160px;column-gap:10px}
+@media (min-width:900px){.masonry{columns:3 260px;column-gap:14px}}
+.masonry li{break-inside:avoid;margin-bottom:10px}
+@media (min-width:900px){.masonry li{margin-bottom:14px}}
+.masonry button{position:relative;display:block;width:100%;padding:0;border:0;border-radius:18px;overflow:hidden;background:var(--bg3);cursor:zoom-in}
+.masonry img{width:100%;height:auto;transition:transform 1.2s var(--ease-out)}
+@media (hover:hover){.masonry button:hover img{transform:scale(1.04)}}
+.masonry__cap{position:absolute;inset-inline:0;bottom:0;display:grid;padding:30px 12px 10px;text-align:start;color:#fff;background:linear-gradient(to top,rgba(6,10,20,.82),transparent)}
+.masonry__cap b{font-size:14px}
+.masonry__cap small{font-size:12px;opacity:.8}
+.skel{position:relative;height:200px;border-radius:18px;background:var(--bg3);overflow:hidden}
+.masonry li:nth-child(2) .skel{height:260px}
+.skel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);transform:translate3d(-100%,0,0);animation:shimmer 1.6s infinite}
+@keyframes shimmer{to{transform:translate3d(100%,0,0)}}
+.empty{display:grid;justify-items:center;gap:10px;padding:44px 20px;border-radius:var(--r);border:1px dashed var(--line);text-align:center;color:var(--ink2)}
+.empty svg{width:44px;height:44px;color:var(--accent)}
 
-      /* ===== Dynamic gallery (masonry) ===== */
-      .x-masonry { columns: 3 260px; column-gap: 18px; margin: 0; padding: 0; list-style: none; }
-      .x-masonry li { break-inside: avoid; margin-bottom: 18px; }
-      .x-masonry button { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--x-card-border); border-radius: 22px; overflow: hidden; cursor: zoom-in; background: var(--x-bg3); text-align: start; color: #f4ede0; font-family: var(--sans); transition: box-shadow 0.5s var(--x-ease), border-color 0.5s var(--x-ease); }
-      .x-masonry img { width: 100%; height: auto; min-height: 120px; transition: transform 1.2s var(--x-ease); }
-      .x-masonry button:hover { box-shadow: var(--x-glow); border-color: transparent; }
-      .x-masonry button:hover img { transform: scale(1.04); }
-      .x-masonry__cap { position: absolute; inset-inline: 0; bottom: 0; display: grid; gap: 2px; padding: 40px 18px 14px; background: linear-gradient(to top, rgba(8, 8, 10, 0.82), transparent); }
-      .x-masonry__cap b { font-size: 15px; font-weight: 600; }
-      .x-masonry__cap small { font-size: 12px; color: rgba(244, 237, 224, 0.78); }
-      .x-skel { height: 220px; border-radius: 22px; background: linear-gradient(100deg, var(--x-bg3) 30%, color-mix(in srgb, var(--x-accent) 10%, var(--x-bg3)) 50%, var(--x-bg3) 70%); background-size: 200% 100%; animation: x-shimmer 1.6s linear infinite; }
-      .x-masonry li:nth-child(2) .x-skel { height: 300px; }
-      @keyframes x-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
-      .x-empty { display: flex; align-items: center; gap: 18px; padding: 30px 28px; border-radius: 26px; border: 1px dashed var(--x-line); background: var(--x-glass); color: var(--x-ink2); font-size: 16px; }
-      .x-empty svg { flex: none; width: 40px; height: 40px; color: var(--x-accent-text); }
+/* files (dynamic) */
+.files{display:grid;gap:12px}
+@media (min-width:760px){.files{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.file{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:20px;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--card-border);transition:transform .5s var(--ease-out)}
+@media (hover:hover){.file:hover{transform:translateY(-3px)}}
+.file__icon{position:relative;flex:none;width:44px;height:52px;color:var(--accent)}
+.file__icon svg{width:100%;height:100%}
+.file__ext{position:absolute;inset-inline:0;bottom:8px;text-align:center;font:800 10px/1 system-ui,sans-serif;letter-spacing:.04em;color:var(--accent-text)}
+.file__body{display:grid;flex:1;min-width:0}
+.file__title{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.file__meta{font-size:13px;color:var(--ink3)}
+.file__dl{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:var(--on-accent)}
+.file__dl svg{width:20px;height:20px}
 
-      /* ===== Files ===== */
-      .x-files { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
-      .x-file { display: flex; align-items: center; gap: 18px; min-height: 96px; padding: 20px 22px; border-radius: 22px; text-decoration: none; color: var(--x-ink); background: var(--x-glass); border: 1px solid var(--x-card-border); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); transition: transform 0.5s var(--x-ease), box-shadow 0.5s var(--x-ease), border-color 0.5s var(--x-ease); }
-      .x-file:hover { transform: translateY(-4px); box-shadow: var(--x-glow); border-color: transparent; }
-      .x-file__icon { position: relative; flex: none; width: 52px; height: 62px; color: var(--x-accent-text); }
-      .x-file__icon svg { width: 100%; height: 100%; }
-      .x-file__ext { position: absolute; inset-inline: 0; bottom: 9px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; direction: ltr; }
-      .x-file__body { display: grid; gap: 4px; flex: 1; min-width: 0; }
-      .x-file__title { font-size: 16px; font-weight: 600; line-height: 1.6; overflow-wrap: anywhere; }
-      .x-file__meta { font-size: 13px; color: var(--x-ink2); }
-      .x-file__dl { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--x-grad); color: var(--x-on-accent); }
-      .x-file__dl svg { width: 20px; height: 20px; }
+/* consult */
+.consult{display:grid;gap:34px;align-items:center}
+@media (min-width:960px){.consult{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px}}
+.callcard{position:relative;display:grid;gap:12px;padding:26px 22px;border-radius:26px;background:var(--surface-solid);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;isolation:isolate}
+.callcard::before{content:"";position:absolute;inset:-40% -30% auto auto;width:300px;height:300px;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(214,176,108,.22),transparent 70%)}
+.callcard h3{font-size:22px;font-weight:800}
+.callcard>p{color:var(--ink2);font-size:15px}
+.callcard__main{display:grid;text-decoration:none;color:var(--ink)}
+.callcard__main small{font-size:13px;color:var(--ink3)}
+.callcard__main b{font-size:clamp(28px,7vw,34px);font-weight:800;letter-spacing:.02em;line-height:1.5}
+.callcard .phones a{color:var(--ink);background:var(--hl);border-color:var(--card-border)}
 
-      /* ===== Consult ===== */
-      .x-consult { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
-      .x-callcard {
-        position: relative; display: grid; gap: 14px; padding: clamp(28px, 4vw, 44px); border-radius: 30px; overflow: hidden;
-        background: linear-gradient(160deg, color-mix(in srgb, var(--x-accent) 16%, var(--x-bg2)), var(--x-bg2) 60%);
-        border: 1px solid var(--x-line); box-shadow: var(--x-shadow);
-      }
-      .x-callcard::after { content: ""; position: absolute; width: 260px; height: 260px; top: -120px; left: -100px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--x-accent2) 30%, transparent), transparent 70%); pointer-events: none; }
-      .x-callcard h3 { font-size: clamp(24px, 3vw, 30px); font-weight: 700; }
-      .x-callcard > p { color: var(--x-ink2); }
-      .x-callcard__phone { display: grid; gap: 2px; padding: 16px 20px; border-radius: 18px; text-decoration: none; color: var(--x-ink); border: 1px solid var(--x-card-border); background: var(--x-glass); transition: box-shadow 0.4s var(--x-ease), border-color 0.4s var(--x-ease); }
-      .x-callcard__phone:hover { box-shadow: var(--x-glow); border-color: transparent; }
-      .x-callcard__phone small { font-size: 13px; color: var(--x-ink2); }
-      .x-callcard__phone b { font-size: clamp(24px, 3vw, 30px); font-weight: 700; justify-self: start; }
-      @media (max-width: 899px) { .x-consult { grid-template-columns: minmax(0, 1fr); } }
+/* faq */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{border-radius:20px;background:var(--surface);border:1px solid var(--card-border);overflow:hidden}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;padding:14px 20px;cursor:pointer;list-style:none;font-size:17px;font-weight:700;-webkit-tap-highlight-color:transparent}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--hl) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c49a50' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .5s var(--ease-out)}
+.faq details[open] summary::after{transform:rotate(135deg)}
+.faq details p{padding:0 20px 18px;color:var(--ink2);font-size:16px}
+.faq details[open] p{animation:fadeUp .5s var(--ease-out) both}
+@keyframes fadeUp{from{opacity:0;transform:translate3d(0,-6px,0)}to{opacity:1;transform:none}}
 
-      /* ===== FAQ ===== */
-      .x-faq { display: grid; gap: 14px; max-width: 900px; }
-      .x-faq details { border-radius: 22px; background: var(--x-glass); border: 1px solid var(--x-card-border); padding: 0 26px; transition: border-color 0.4s var(--x-ease), box-shadow 0.4s var(--x-ease); }
-      .x-faq details[open] { border-color: var(--x-line); box-shadow: var(--x-shadow); }
-      .x-faq summary { list-style: none; cursor: pointer; min-height: 44px; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 17px; font-weight: 600; }
-      .x-faq summary::-webkit-details-marker { display: none; }
-      .x-faq summary::after { content: "+"; flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--x-line); color: var(--x-accent-text); font-size: 18px; font-weight: 300; transition: transform 0.4s var(--x-ease), background-color 0.4s var(--x-ease); }
-      .x-faq details[open] summary::after { transform: rotate(45deg); background: color-mix(in srgb, var(--x-accent) 14%, transparent); }
-      .x-faq details p { padding: 0 0 22px; color: var(--x-ink2); max-width: 66ch; line-height: 2; }
+/* contact */
+.contact{display:grid;gap:18px}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px}}
+.info{display:grid;gap:14px;align-content:start;padding:24px 22px;border-radius:26px;background:var(--surface);border:1px solid var(--card-border)}
+.info dl{display:grid}
+.info__row{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:50px;border-bottom:1px solid var(--line-faint)}
+.info__row dt{color:var(--ink2);font-size:15px}
+.info__row dd{font-weight:700}
+.info__row dd a{text-decoration:none;font-size:17px;color:var(--ink)}
+.info__addr{display:flex;align-items:flex-start;gap:10px;color:var(--ink2);font-size:15px;padding-top:4px}
+.info__addr .ico{color:var(--accent);margin-top:5px}
+.mapcard{display:grid;gap:12px;padding:10px;border-radius:26px;background:var(--surface);border:1px solid var(--card-border)}
+.mapbox{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--bg3)}
+@media (min-width:960px){.mapbox{aspect-ratio:auto;min-height:380px;height:100%}}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .8s var(--ease)}
+.mapbox iframe.ok{opacity:1}
+:root[data-theme="dark"] .mapbox iframe{filter:invert(.9) hue-rotate(180deg) saturate(.6) brightness(.95)}
+.mapbox__ph{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:8px;color:var(--ink2);font-size:14px;background:radial-gradient(circle at 50% 45%,var(--hl),transparent 60%),repeating-linear-gradient(45deg,transparent 0 22px,var(--line-faint) 22px 23px)}
+.mapbox__ph svg{width:38px;height:38px;color:var(--accent)}
+.maplinks{display:flex;flex-wrap:wrap;gap:8px;padding:2px 4px 4px}
+.maplinks a{flex:1 1 120px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border-radius:14px;text-decoration:none;font-size:14px;font-weight:700;color:var(--ink);border:1px solid var(--line)}
+.mapnote{padding:0 6px 4px;font-size:12.5px;color:var(--ink3)}
 
-      /* ===== Contact ===== */
-      .x-contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 24px; align-items: start; }
-      .x-info { display: grid; padding: 10px 28px 24px; border-radius: 26px; background: var(--x-glass); border: 1px solid var(--x-card-border); }
-      .x-info__row { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 64px; padding-block: 12px; border-bottom: 1px solid var(--x-line-faint); }
-      .x-info__row dt { color: var(--x-ink2); font-size: 15px; }
-      .x-info__row dd { margin: 0; font-weight: 600; font-size: 16px; text-align: end; }
-      .x-info__row a { display: inline-flex; align-items: center; min-height: 44px; color: var(--x-accent-text); text-decoration: none; font-size: 18px; }
-      .x-info__row a:hover { text-decoration: underline; }
-      .x-info__addr { margin-top: 18px; font-size: 14px; color: var(--x-ink2); display: flex; gap: 10px; align-items: flex-start; }
-      .x-info__addr .x-ico { color: var(--x-accent-text); margin-top: 4px; }
-      .x-info .x-btn { margin-top: 20px; }
-      .x-mapcard { padding: 8px; border-radius: 26px; border: 1px solid var(--x-card-border); background: var(--x-glass); }
-      @media (max-width: 899px) { .x-contact { grid-template-columns: minmax(0, 1fr); } }
+/* footer */
+.foot{padding:56px 0 calc(120px + env(safe-area-inset-bottom,0px));background:var(--bg2);border-top:1px solid var(--line-faint)}
+.foot__grid{display:grid;gap:22px}
+.foot p{font-size:14px;color:var(--ink2);line-height:2.2}
+.foot p a{text-decoration:none;color:var(--ink);font-weight:700}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 6px}
+.foot nav a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;border-radius:10px;font-size:14px;text-decoration:none;color:var(--ink2)}
+.foot nav a:hover{color:var(--accent-text)}
+@media (min-width:900px){.foot{padding-bottom:56px}}
 
-      /* ===== Footer ===== */
-      .x-foot { position: relative; background: var(--x-bg2); padding-block: 56px 40px; }
-      .x-foot::before { content: ""; position: absolute; top: 0; inset-inline: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--x-accent), transparent); opacity: 0.5; }
-      .x-foot__grid { display: grid; gap: 22px; }
-      .x-foot p { font-size: 14px; color: var(--x-ink2); max-width: 80ch; }
-      .x-foot a { color: var(--x-ink); }
-      .x-foot p a.x-num { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; vertical-align: middle; }
-      .x-foot__nav { display: flex; flex-wrap: wrap; gap: 4px 6px; }
-      .x-foot__nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 999px; font-size: 14px; text-decoration: none; color: var(--x-ink2); border: 1px solid var(--x-line-faint); }
-      .x-foot__nav a:hover { color: var(--x-accent-text); border-color: var(--x-line); }
+/* floating */
+.float{position:fixed;z-index:50;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;justify-items:center;opacity:0;transform:translate3d(0,24px,0) scale(.92);pointer-events:none;transition:opacity .5s var(--ease-out),transform .6s var(--ease-out)}
+.float.show{opacity:1;transform:none;pointer-events:auto}
+.float__b{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 12px 26px -10px rgba(0,0,0,.5);transition:transform .4s var(--ease-out)}
+.float__b:active{transform:scale(.92)}
+.float__b .ico{width:26px;height:26px}
+.float__b--wa{background:var(--wa)}.float__b--tg{background:var(--tg)}
+.fab{position:relative;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:var(--on-accent);box-shadow:0 16px 34px -12px rgba(214,176,108,.8),inset 0 1px 0 rgba(255,255,255,.4)}
+.fab svg{width:26px;height:26px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--gold2);animation:ring 2.6s var(--ease-out) infinite}
+@keyframes ring{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.6)}}
+@media (min-width:900px){.fab{display:none}.float{left:22px;bottom:22px}}
 
+/* lightbox */
+.lb{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#fff}
+.lb::backdrop{background:rgba(4,7,14,.92)}
+.lb[open]{display:grid;grid-template-rows:1fr auto auto;place-items:center;padding:calc(env(safe-area-inset-top,0px) + 16px) 12px calc(env(safe-area-inset-bottom,0px) + 16px);animation:lbIn .45s var(--ease-out)}
+@keyframes lbIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+.lb img{max-width:100%;max-height:calc(100vh - 170px);border-radius:14px;object-fit:contain;transition:opacity .3s}
+.lb__cap{display:grid;justify-items:center;padding:12px 8px 4px;text-align:center;font-weight:700}
+.lb__cap small{font-weight:400;opacity:.75}
+.lb__bar{display:flex;gap:10px}
+.lb__bar button{min-width:52px;min-height:48px;padding:6px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:18px;cursor:pointer}
+.lb__bar button[hidden]{display:none}
 
-      /* ===== WhatsApp / Telegram ===== */
-      .x-social { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-      .x-soc { flex: 1 1 130px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none; color: #fff; }
-      .x-soc .x-ico { width: 20px; height: 20px; }
-      .x-soc--wa { background: #1FAF5A; } .x-soc--wa:hover { background: #179a4d; }
-      .x-soc--tg { background: #229ED9; } .x-soc--tg:hover { background: #1b8cc2; }
-      .x-float { position: fixed; z-index: 50; left: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 12px; }
-      .x-float__b { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; color: #fff; box-shadow: 0 10px 26px -8px rgba(0,0,0,.45); }
-      .x-float__b .x-ico { width: 28px; height: 28px; }
-      @media (max-width: 760px) { .x-float { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); left: 22px; } }
-
-      /* ===== Floating call button (phones) ===== */
-      .x-fab { display: none; }
-      @media (max-width: 760px) {
-        .x-fab {
-          position: fixed; z-index: 50; left: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-          width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center;
-          background: var(--x-grad); color: var(--x-on-accent); text-decoration: none;
-          box-shadow: 0 14px 34px -10px color-mix(in srgb, var(--x-accent) 80%, transparent), 0 0 0 1px rgba(255, 255, 255, 0.12) inset;
-        }
-        .x-fab svg { width: 26px; height: 26px; }
-        .x-fab::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--x-accent2); animation: x-ring 2.4s var(--x-ease) infinite; }
-        .x-foot { padding-bottom: 110px; }
-      }
-      @keyframes x-ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(1.55); opacity: 0; } }
-
-      /* ===== Lightbox ===== */
-      .x-lightbox { border: 0; padding: 0; margin: auto; max-width: min(1400px, 94vw); max-height: 94vh; background: transparent; overflow: visible; }
-      .x-lightbox::backdrop { background: rgba(6, 6, 8, 0.9); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-      .x-lightbox[open] { display: grid; gap: 14px; justify-items: center; animation: x-fade 0.35s var(--x-ease) both; }
-      .x-lightbox img { max-width: 100%; max-height: calc(94vh - 120px); width: auto; height: auto; border-radius: 18px; border: 1px solid rgba(230, 201, 138, 0.25); }
-      .x-lightbox__cap { display: grid; gap: 2px; text-align: center; color: #f4ede0; font-size: 15px; font-weight: 600; }
-      .x-lightbox__cap small { font-size: 13px; font-weight: 400; color: rgba(244, 237, 224, 0.72); }
-      .x-lightbox__bar { display: flex; gap: 10px; justify-content: center; }
-      .x-lightbox__bar button { min-width: 48px; min-height: 48px; padding: 0 18px; border-radius: 999px; cursor: pointer; border: 1px solid rgba(230, 201, 138, 0.4); background: rgba(255, 255, 255, 0.06); color: #f4ede0; font: 500 15px var(--sans); }
-      .x-lightbox__bar button:hover { background: rgba(230, 201, 138, 0.18); }
-
-      /* Solid fill under every gradient, so text on it keeps its contrast */
-      .x-btn--gold, .x-brand__mark, .x-why__check, .x-file__dl, .x-fab { background-color: var(--x-fill); }
-
-      /* ===== Reveal on scroll ===== */
-      .x-js .x-reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--x-ease), transform 0.9s var(--x-ease); transition-delay: var(--d, 0s); }
-      .x-js .x-reveal.is-in { opacity: 1; transform: none; }
-      @media (prefers-reduced-motion: reduce) {
-        .x-js .x-reveal { opacity: 1; transform: none; transition: none; }
-        .x-hero__img, .x-menu.is-open, .x-menu.is-open .x-menu__list a { animation: none; }
-        .x-card, .x-btn, .x-step, .x-file, .x-shot img, .x-masonry img { transition: none; }
-        .x-fab::before, .x-skel, .x-lightbox[open] { animation: none; }
-      }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
+  .js .rv{opacity:1;transform:none}
+  .hero__media{will-change:auto}
+}
     </style>
   </head>
   <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></symbol>
+      <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    </svg>
+    <a class="skip" href="#main">رفتن به محتوای اصلی</a>
     <div class="page" id="top">
-      <div class="x-topbar" aria-label="شماره‌های تماس">
-        <span>پذیرش و مشاوره شبانه‌روزی</span>
-        <a href="tel:+989388650500"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>تلفن تماس / موبایل: <span class="x-num">۰۹۳۸۸۶۵۰۵۰۰</span></a>
-      </div>
-
-      <div class="x-navwrap">
-        <header class="x-nav" id="x-nav">
-          <a class="x-brand" href="#top" aria-label="موسسه طلوع مهر، بازگشت به بالای صفحه"><span class="x-brand__mark" aria-hidden="true">ط</span>موسسه طلوع مهر ملایر</a>
-          <nav aria-label="منوی اصلی">
-            <ul class="x-nav__list">
-              <li><a class="x-nav__item" href="#about">درباره ما</a></li>
-              <li><a class="x-nav__item" href="#services">خدمات</a></li>
-              <li><a class="x-nav__item" href="#team">کادر درمان</a></li>
-              <li><a class="x-nav__item" href="#admission">مراحل پذیرش</a></li>
-              <li><a class="x-nav__item" href="#space">فضای مرکز</a></li>
-              <li><a class="x-nav__item" href="#gallery">گالری</a></li>
-              <li><a class="x-nav__item" href="#files">فایل‌ها</a></li>
-              <li><a class="x-nav__item" href="#consult">مشاوره</a></li>
-              <li><a class="x-nav__item" href="#faq">سوالات</a></li>
-              <li><a class="x-nav__item" href="#contact">تماس</a></li>
-            </ul>
-          </nav>
-          <div class="x-nav__tools">
-            <a class="x-btn x-btn--gold x-nav__call" href="tel:+989388650500">تماس فوری</a>
-            <button class="x-iconbtn x-theme" id="x-theme" type="button" aria-label="تغییر به حالت روشن">
-              <svg class="x-ico x-ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
-              <svg class="x-ico x-ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-            </button>
-            <button class="x-iconbtn x-burger" id="x-burger" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="x-menu"><span></span></button>
-          </div>
-        </header>
-      </div>
-
-      <div class="x-menu" id="x-menu" role="dialog" aria-modal="true" aria-label="منو" inert>
-        <div class="x-menu__top">
-          <a class="x-brand" href="#top"><span class="x-brand__mark" aria-hidden="true">ط</span>موسسه طلوع مهر ملایر</a>
-          <button class="x-iconbtn x-close" id="x-close" type="button" aria-label="بستن منو"><span></span></button>
+      <header class="hdr" id="x-nav">
+        <a class="brand" href="#top" aria-label="موسسه طلوع مهر، بازگشت به بالای صفحه"><span class="brand__mark" aria-hidden="true">ط</span><span>موسسه طلوع مهر ملایر<small>کمپ شهرام</small></span></a>
+        <nav class="nav" aria-label="منوی اصلی">
+          <ul>
+            <li><a href="#about">درباره ما</a></li>
+            <li><a href="#services">خدمات</a></li>
+            <li><a href="#team">کادر درمان</a></li>
+            <li><a href="#admission">مراحل پذیرش</a></li>
+            <li><a href="#space">فضای مرکز</a></li>
+            <li><a href="#gallery">گالری</a></li>
+            <li><a href="#files">فایل‌ها</a></li>
+            <li><a href="#consult">مشاوره</a></li>
+            <li><a href="#faq">سوالات</a></li>
+            <li><a href="#contact">تماس</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <a class="btn btn--gold hdr__call" href="tel:+989388650500"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>تماس فوری</a>
+          <button class="ibtn theme" id="x-theme" type="button" aria-label="تغییر به حالت روشن">
+            <svg class="ico i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+            <svg class="ico i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+          <button class="ibtn burger" id="x-burger" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="x-menu"><span></span></button>
         </div>
-        <ul class="x-menu__list">
-          <li><a href="#about" style="--i: 0">درباره ما</a></li>
-          <li><a href="#services" style="--i: 1">خدمات</a></li>
-          <li><a href="#team" style="--i: 2">کادر درمان</a></li>
-          <li><a href="#admission" style="--i: 3">مراحل پذیرش</a></li>
-          <li><a href="#space" style="--i: 4">فضای مرکز</a></li>
-          <li><a href="#gallery" style="--i: 5">گالری</a></li>
-          <li><a href="#files" style="--i: 6">فایل‌ها و اطلاعیه‌ها</a></li>
-          <li><a href="#consult" style="--i: 7">مشاوره</a></li>
-          <li><a href="#faq" style="--i: 8">سوالات</a></li>
-          <li><a href="#contact" style="--i: 9">تماس</a></li>
+      </header>
+
+      <div class="menu" id="x-menu" role="dialog" aria-modal="true" aria-label="منو" inert>
+        <div class="menu__top">
+          <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true">ط</span><span>موسسه طلوع مهر ملایر<small>کمپ شهرام</small></span></a>
+          <button class="ibtn close" id="x-close" type="button" aria-label="بستن منو"><span></span></button>
+        </div>
+        <ul class="menu__list">
+          <li><a href="#about" style="--i:0">درباره ما</a></li>
+          <li><a href="#services" style="--i:1">خدمات</a></li>
+          <li><a href="#team" style="--i:2">کادر درمان</a></li>
+          <li><a href="#admission" style="--i:3">مراحل پذیرش</a></li>
+          <li><a href="#why" style="--i:4">چرا طلوع مهر</a></li>
+          <li><a href="#space" style="--i:5">فضای مرکز</a></li>
+          <li><a href="#gallery" style="--i:6">گالری</a></li>
+          <li><a href="#files" style="--i:7">فایل‌ها و اطلاعیه‌ها</a></li>
+          <li><a href="#consult" style="--i:8">مشاوره</a></li>
+          <li><a href="#faq" style="--i:9">سوالات</a></li>
+          <li><a href="#contact" style="--i:10">تماس</a></li>
         </ul>
-        <div class="x-menu__foot"><a class="x-btn x-btn--gold" href="tel:+989388650500">تماس: <span class="x-num">۰۹۳۸۸۶۵۰۵۰۰</span></a></div>
+        <div class="menu__foot">
+          <a class="btn btn--gold" href="tel:+989388650500"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>تماس: <span class="num">۰۹۳۸۸۶۵۰۵۰۰</span></a>
+        </div>
       </div>
 
       <main id="main">
-        <section class="x-hero" aria-label="معرفی">
-          <img class="x-hero__img" src="tolou_hero_real.jpg" alt="حیاط و حوض موسسه طلوع مهر ملایر" width="1600" height="889" fetchpriority="high" />
-          <div class="x-hero__inner">
-            <div class="x-hero__copy">
-              <p class="x-hero__badge">موسسه طلوع مهر (کمپ شهرام) · با مجوز بهزیستی · از سال ۱۳۸۹</p>
-              <h1><span class="x-gold">موسسه طلوع مهر ملایر</span></h1>
-              <p class="x-hero__sub" style="margin-top:6px">کمپ شهرام</p>
-              <p class="x-hero__lead">موسسه طلوع مهر از سال ۱۳۸۹ با مجوز رسمی بهزیستی در ملایر فعال است.</p>
-              <p class="x-hero__sub">مرکز ترک اعتیاد و بهبودی در ملایر؛ جایی برای یک طلوع تازه، با احترام، آرامش و رازداری کامل.</p>
-              <div class="x-hero__ctas">
-                <a class="x-btn x-btn--gold" href="tel:+989388650500"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>تماس فوری</a><div class="x-social"><a class="x-soc x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg>واتساپ</a><a class="x-soc x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg>تلگرام</a></div>
-                <a class="x-btn x-btn--ghost" href="#consult">مشاوره رایگان</a>
+        <section class="hero" aria-label="معرفی">
+          <div class="hero__media" id="x-hero-media">
+            <picture>
+              <source media="(max-width: 700px)" type="image/webp" srcset="img/hero-m.webp" />
+              <source media="(max-width: 700px)" srcset="img/hero-m.jpg" />
+              <source type="image/webp" srcset="img/hero-1000.webp 1000w, img/hero-1600.webp 1600w" sizes="100vw" />
+              <img src="tolou_hero_real.jpg" srcset="img/hero-1000.jpg 1000w, tolou_hero_real.jpg 1600w" sizes="100vw" alt="حیاط و حوض موسسه طلوع مهر ملایر" width="1600" height="889" fetchpriority="high" decoding="async" />
+            </picture>
+          </div>
+          <div class="hero__scrim" aria-hidden="true"></div>
+          <div class="hero__inner">
+            <div class="hero__copy">
+              <p class="badge">با مجوز بهزیستی · از سال ۱۳۸۹</p>
+              <h1><span class="gold">موسسه طلوع مهر ملایر</span></h1>
+              <p class="hero__sub">کمپ شهرام</p>
+              <div class="hero__ctas">
+                <a class="btn btn--gold" href="tel:+989388650500"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>تماس فوری</a>
+                <a class="btn btn--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>واتساپ</a>
+                <a class="btn btn--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>تلگرام</a>
+                <a class="btn btn--ghost" href="#consult">مشاوره رایگان</a>
               </div>
-              <ul class="x-hero__meta">
+              <ul class="hero__meta">
                 <li>مرکز اقامتی ویژه آقایان</li>
                 <li>حمایت از خانواده‌ها</li>
                 <li>مشاوره تلفنی رایگان</li>
               </ul>
             </div>
-            <aside class="x-hero__card" aria-label="تماس فوری">
-              <p class="x-hero__card-head">پذیرش و مشاوره شبانه‌روزی</p>
-              <p class="x-hero__card-label">تلفن تماس / موبایل</p>
-              <a class="x-hero__card-phone x-num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a><a class="x-num" href="tel:+989381889037" style="display:block;color:inherit;margin-top:4px">۰۹۳۸۱۸۸۹۰۳۷</a><a class="x-num" href="tel:+989185470500" style="display:block;color:inherit;margin-top:4px">۰۹۱۸۵۴۷۰۵۰۰</a><a class="x-num" href="tel:+988132228101" style="display:block;color:inherit;margin-top:4px">۰۸۱۳۲۲۲۸۱۰۱</a>
-              <p>تماس با ما اولین قدم است؛ گفت‌وگو محرمانه و بی‌قضاوت است.</p>
+            <aside class="hcard" aria-label="تماس فوری">
+              <p class="hcard__head">پذیرش و مشاوره شبانه‌روزی</p>
+              <p class="hcard__label">تلفن تماس / موبایل</p>
+              <a class="hcard__main num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a>
+              <div class="phones">
+                <a class="num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a>
+                <a class="num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a>
+                <a class="num" href="tel:+988132228101" style="grid-column:1/-1">۰۸۱۳۲۲۲۸۱۰۱</a>
+              </div>
+              <p class="hcard__note">تماس با ما اولین قدم است؛ گفت‌وگو محرمانه و بی‌قضاوت است.</p>
             </aside>
           </div>
         </section>
 
-        <section class="x-sec" id="about" data-nav="درباره ما">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">درباره ما</p>
-              <h2>از سال ۱۳۸۹ در ملایر، محیطی آرام و محترمانه برای شروع دوباره.</h2>
-              <p class="x-sub">با مجوز رسمی بهزیستی، در ملایر.</p>
+        <section class="sec" id="about" data-nav="درباره ما">
+          <div class="wrap">
+            <div class="about">
+              <div>
+                <div class="head rv">
+                  <p class="eyebrow">درباره ما</p>
+                  <h2>از سال ۱۳۸۹ در ملایر، محیطی آرام و محترمانه برای شروع دوباره.</h2>
+                  <p class="lead">موسسه طلوع مهر از سال ۱۳۸۹ با مجوز رسمی بهزیستی در ملایر فعال است.</p>
+                </div>
+                <div class="prose rv" style="--d:.08s">
+                  <p class="quote">مرکز ترک اعتیاد و بهبودی در ملایر؛ جایی برای یک طلوع تازه، با احترام، آرامش و رازداری کامل.</p>
+                  <p>موسسه طلوع مهر، که در ملایر بیشتر با نام «کمپ شهرام» شناخته می‌شود، از سال ۱۳۸۹ در ملایر در کنار افرادی است که می‌خواهند از چرخه اعتیاد بیرون بیایند، و در کنار خانواده‌هایی که برای عزیزشان نگران‌اند.</p>
+                  <p>مرکز در زمینی به مساحت ۱۲۰۰ متر مربع با ۵۳۰ متر مربع زیربنا و ظرفیت ۶۰ نفر ساخته شده و با مجوز بهزیستی فعالیت می‌کند. باور ما این است که بهبودی در محیطی آرام، بدون تنش و همراه با احترام به کرامت انسان شکل می‌گیرد؛ هر کسی که از در این مرکز وارد می‌شود، شایسته یک شروع تازه است.</p>
+                </div>
+              </div>
+              <figure class="photo about__photo rv rv--img" style="--d:.12s">
+                <picture>
+                  <source type="image/webp" srcset="img/building-560.webp 560w, img/building-1080.webp 1080w" sizes="(min-width: 900px) 460px, 92vw" />
+                  <img src="img/building-560.jpg" alt="نمای ساختمان کمپ شهرام – موسسه طلوع مهر ملایر" width="560" height="560" loading="lazy" decoding="async" />
+                </picture>
+                <figcaption class="about__chip">نمای ساختمان کمپ شهرام</figcaption>
+              </figure>
             </div>
-            <div class="x-prose x-reveal">
-              <p>موسسه طلوع مهر، که در ملایر بیشتر با نام «کمپ شهرام» شناخته می‌شود، از سال ۱۳۸۹ در ملایر در کنار افرادی است که می‌خواهند از چرخه اعتیاد بیرون بیایند، و در کنار خانواده‌هایی که برای عزیزشان نگران‌اند.</p>
-              <p>مرکز در زمینی به مساحت ۱۲۰۰ متر مربع با ۵۳۰ متر مربع زیربنا و ظرفیت ۶۰ نفر ساخته شده و با مجوز بهزیستی فعالیت می‌کند. باور ما این است که بهبودی در محیطی آرام، بدون تنش و همراه با احترام به کرامت انسان شکل می‌گیرد؛ هر کسی که از در این مرکز وارد می‌شود، شایسته یک شروع تازه است.</p>
-            </div>
-            <div class="x-stats x-reveal" role="list" aria-label="نکات کلیدی">
-              <div class="x-stat" role="listitem"><span class="x-stat__fig x-gold">۶۰ نفر</span><span class="x-stat__label">ظرفیت</span></div>
-              <div class="x-stat" role="listitem"><span class="x-stat__fig x-gold">۱۲۰۰ متر</span><span class="x-stat__label">مربع فضا</span></div>
-              <div class="x-stat" role="listitem"><span class="x-stat__fig x-gold">از ۱۳۸۹</span><span class="x-stat__label">در کنار شما، در ملایر</span></div>
-              <div class="x-stat" role="listitem"><span class="x-stat__fig x-gold">۵ از ۵</span><span class="x-stat__label">امتیاز کاربران</span></div>
+            <div class="stats rv" role="list" aria-label="نکات کلیدی">
+              <div class="stat" role="listitem"><span class="stat__fig gold">۶۰ نفر</span><span class="stat__label">ظرفیت</span></div>
+              <div class="stat" role="listitem"><span class="stat__fig gold">۱۲۰۰ متر</span><span class="stat__label">مربع فضا</span></div>
+              <div class="stat" role="listitem"><span class="stat__fig gold">از ۱۳۸۹</span><span class="stat__label">در کنار شما، در ملایر</span></div>
+              <div class="stat" role="listitem"><span class="stat__fig gold">۵ از ۵</span><span class="stat__label">امتیاز کاربران</span></div>
             </div>
           </div>
         </section>
 
-        <section class="x-sec x-sec--alt" id="services" data-nav="خدمات">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">خدمات ما</p>
+        <section class="sec sec--alt" id="services" data-nav="خدمات">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">خدمات ما</p>
               <h2>درمان جسم، ذهن و رابطه‌ها، در کنار هم.</h2>
-              <p class="x-sub">از سم‌زدایی تا پیگیری پس از ترخیص.</p>
+              <p class="lead">از سم‌زدایی تا پیگیری پس از ترخیص.</p>
             </div>
-            <div class="x-cards">
-              <article class="x-card x-reveal"><span class="x-card__num">۰۱</span><h3>سم‌زدایی و ترک اقامتی</h3><p>دوره ترک در محیط اقامتی و زیر نظر کادر مجرب انجام می‌شود. علائم دوران ترک به‌دقت پیگیری می‌شود تا این مرحله با کمترین سختی و بیشترین ایمنی بگذرد.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.08s"><span class="x-card__num">۰۲</span><h3>مشاوره فردی و روان‌درمانی</h3><p>هر مراجع در جلسات فردی فرصت دارد ریشه‌های مصرف را بشناسد و درباره دغدغه‌هایش آزادانه صحبت کند. هدف، ساختن راه‌های تازه برای کنار آمدن با فشارها و احساسات است.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.16s"><span class="x-card__num">۰۳</span><h3>جلسات گروهی و برنامه ۱۲ قدم</h3><p>در جلسات گروهی، مراجعان تجربه‌هایشان را با هم در میان می‌گذارند و می‌بینند که در این مسیر تنها نیستند. برنامه ۱۲ قدم چارچوبی آزموده برای ادامه بهبودی فراهم می‌کند.</p></article>
-              <article class="x-card x-reveal"><span class="x-card__num">۰۴</span><h3>مشاوره و آموزش خانواده</h3><p>اعتیاد همه خانواده را درگیر می‌کند و بهبودی هم به همراهی آن‌ها نیاز دارد. در جلسات خانواده یاد می‌گیرید چطور حمایت کنید، مرزها را حفظ کنید و از خودتان هم مراقبت کنید.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.08s"><span class="x-card__num">۰۵</span><h3>ورزش و مهارت‌های زندگی</h3><p>برنامه‌های ورزشی به بازگشت توان جسمی و نظم روزانه کمک می‌کند. در کنار آن، مهارت‌هایی مثل مدیریت خشم، حل مسئله و ارتباط مؤثر تمرین می‌شود.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.16s"><span class="x-card__num">۰۶</span><h3>پیگیری پس از ترخیص</h3><p>پایان دوره اقامتی، پایان همراهی ما نیست. با پیگیری پس از ترخیص و آموزش پیشگیری از بازگشت، کنار مراجع می‌مانیم تا بهبودی پایدار بماند.</p></article>
+            <div class="cards">
+              <article class="card rv"><span class="card__num">۰۱</span><h3>سم‌زدایی و ترک اقامتی</h3><p>دوره ترک در محیط اقامتی و زیر نظر کادر مجرب انجام می‌شود. علائم دوران ترک به‌دقت پیگیری می‌شود تا این مرحله با کمترین سختی و بیشترین ایمنی بگذرد.</p></article>
+              <article class="card rv" style="--d:.08s"><span class="card__num">۰۲</span><h3>مشاوره فردی و روان‌درمانی</h3><p>هر مراجع در جلسات فردی فرصت دارد ریشه‌های مصرف را بشناسد و درباره دغدغه‌هایش آزادانه صحبت کند. هدف، ساختن راه‌های تازه برای کنار آمدن با فشارها و احساسات است.</p></article>
+              <article class="card rv" style="--d:.16s"><span class="card__num">۰۳</span><h3>جلسات گروهی و برنامه ۱۲ قدم</h3><p>در جلسات گروهی، مراجعان تجربه‌هایشان را با هم در میان می‌گذارند و می‌بینند که در این مسیر تنها نیستند. برنامه ۱۲ قدم چارچوبی آزموده برای ادامه بهبودی فراهم می‌کند.</p></article>
+              <article class="card rv"><span class="card__num">۰۴</span><h3>مشاوره و آموزش خانواده</h3><p>اعتیاد همه خانواده را درگیر می‌کند و بهبودی هم به همراهی آن‌ها نیاز دارد. در جلسات خانواده یاد می‌گیرید چطور حمایت کنید، مرزها را حفظ کنید و از خودتان هم مراقبت کنید.</p></article>
+              <article class="card rv" style="--d:.08s"><span class="card__num">۰۵</span><h3>ورزش و مهارت‌های زندگی</h3><p>برنامه‌های ورزشی به بازگشت توان جسمی و نظم روزانه کمک می‌کند. در کنار آن، مهارت‌هایی مثل مدیریت خشم، حل مسئله و ارتباط مؤثر تمرین می‌شود.</p></article>
+              <article class="card rv" style="--d:.16s"><span class="card__num">۰۶</span><h3>پیگیری پس از ترخیص</h3><p>پایان دوره اقامتی، پایان همراهی ما نیست. با پیگیری پس از ترخیص و آموزش پیشگیری از بازگشت، کنار مراجع می‌مانیم تا بهبودی پایدار بماند.</p></article>
             </div>
           </div>
         </section>
 
-        <section class="x-sec" id="team" data-nav="کادر درمان">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">کادر درمان</p>
+        <section class="sec" id="team" data-nav="کادر درمان">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">کادر درمان</p>
               <h2>تیمی چندتخصصی که در هر مرحله همراه شماست.</h2>
-              <p class="x-sub">هر نقش، بخشی از مسیر بهبودی را بر عهده دارد.</p>
+              <p class="lead">هر نقش، بخشی از مسیر بهبودی را بر عهده دارد.</p>
             </div>
-            <div class="x-cards">
-              <article class="x-card x-reveal"><span class="x-card__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg></span><h3>پزشک متخصص</h3><p>ویزیت مراجعان و نظارت بر روند سم‌زدایی، تا دوره ترک با ایمنی و زیر نظر پزشکی پیش برود.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.08s"><span class="x-card__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span><h3>روانشناس بالینی</h3><p>ارزیابی روانی مراجعان و روان‌درمانی فردی، برای شناخت ریشه‌های مصرف و ساختن راه‌های سالم‌تر.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.16s"><span class="x-card__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5M15.5 14.6c2.6-.3 4.7 1.4 5.5 4.4"/></svg></span><h3>مشاور اعتیاد و خانواده</h3><p>برگزاری جلسات خانواده و آموزش، تا خانواده بداند چگونه در مسیر بهبودی همراه باشد.</p></article>
-              <article class="x-card x-reveal"><span class="x-card__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></span><h3>مددکار اجتماعی</h3><p>پیگیری پس از ترخیص و حمایت شغلی، برای بازگشت مطمئن‌تر به خانه، کار و جامعه.</p></article>
-              <article class="x-card x-reveal" style="--d: 0.08s"><span class="x-card__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>مددیاران دوره‌دیده</h3><p>همراهی شبانه‌روزی مراجعان در طول دوره اقامت؛ همیشه کسی هست که کنارتان باشد.</p></article>
+            <div class="cards">
+              <article class="card card--row rv"><span class="card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></svg></span><h3>پزشک متخصص</h3><p>ویزیت مراجعان و نظارت بر روند سم‌زدایی، تا دوره ترک با ایمنی و زیر نظر پزشکی پیش برود.</p></article>
+              <article class="card card--row rv" style="--d:.08s"><span class="card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span><h3>روانشناس بالینی</h3><p>ارزیابی روانی مراجعان و روان‌درمانی فردی، برای شناخت ریشه‌های مصرف و ساختن راه‌های سالم‌تر.</p></article>
+              <article class="card card--row rv" style="--d:.16s"><span class="card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5M15.5 14.6c2.6-.3 4.7 1.4 5.5 4.4"/></svg></span><h3>مشاور اعتیاد و خانواده</h3><p>برگزاری جلسات خانواده و آموزش، تا خانواده بداند چگونه در مسیر بهبودی همراه باشد.</p></article>
+              <article class="card card--row rv"><span class="card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></span><h3>مددکار اجتماعی</h3><p>پیگیری پس از ترخیص و حمایت شغلی، برای بازگشت مطمئن‌تر به خانه، کار و جامعه.</p></article>
+              <article class="card card--row rv" style="--d:.08s"><span class="card__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>مددیاران دوره‌دیده</h3><p>همراهی شبانه‌روزی مراجعان در طول دوره اقامت؛ همیشه کسی هست که کنارتان باشد.</p></article>
             </div>
           </div>
         </section>
 
-        <section class="x-sec x-sec--alt" id="admission" data-nav="پذیرش">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">مراحل پذیرش</p>
+        <section class="sec sec--alt" id="admission" data-nav="پذیرش">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">مراحل پذیرش</p>
               <h2>چهار قدم، از اولین تماس تا بازگشت به زندگی.</h2>
-              <p class="x-sub">پذیرش شبانه‌روزی است، حتی در روزهای تعطیل.</p>
+              <p class="lead">پذیرش شبانه‌روزی است، حتی در روزهای تعطیل.</p>
             </div>
-            <ol class="x-steps">
-              <li class="x-step x-reveal"><div class="x-step__top"><span class="x-step__num x-gold">۰۱</span><span class="x-step__eyebrow">قدم اول</span></div><h3>تماس و مشاوره رایگان تلفنی</h3><p>با ما تماس بگیرید و شرایط را برایمان بگویید. مشاور ما به سؤال‌هایتان پاسخ می‌دهد و راهنمایی می‌کند که بهترین قدم بعدی چیست؛ این گفت‌وگو رایگان و محرمانه است.</p></li>
-              <li class="x-step x-reveal" style="--d: 0.08s"><div class="x-step__top"><span class="x-step__num x-gold">۰۲</span><span class="x-step__eyebrow">قدم دوم</span></div><h3>ارزیابی اولیه و تشکیل پرونده</h3><p>در بدو ورود، وضعیت جسمی و روانی مراجع ارزیابی می‌شود و پرونده درمانی او تشکیل می‌شود تا برنامه درمان متناسب با شرایط خودش باشد.</p></li>
-              <li class="x-step x-reveal" style="--d: 0.16s"><div class="x-step__top"><span class="x-step__num x-gold">۰۳</span><span class="x-step__eyebrow">قدم سوم</span></div><h3>دوره اقامتی و درمان</h3><p>سم‌زدایی، مشاوره فردی و گروهی، برنامه ۱۲ قدم، ورزش و آموزش مهارت‌های زندگی در کنار هم و در محیطی آرام و امن پیش می‌روند.</p></li>
-              <li class="x-step x-reveal" style="--d: 0.24s"><div class="x-step__top"><span class="x-step__num x-gold">۰۴</span><span class="x-step__eyebrow">قدم چهارم</span></div><h3>ترخیص و پیگیری</h3><p>پس از پایان دوره، پیگیری و حمایت ادامه دارد تا بازگشت به خانه و جامعه با اطمینان بیشتری همراه باشد و از بازگشت به مصرف پیشگیری شود.</p></li>
+            <ol class="steps">
+              <li class="step rv"><span class="step__num">۰۱</span><div class="step__body"><span class="step__eyebrow">قدم اول</span><h3>تماس و مشاوره رایگان تلفنی</h3><p>با ما تماس بگیرید و شرایط را برایمان بگویید. مشاور ما به سؤال‌هایتان پاسخ می‌دهد و راهنمایی می‌کند که بهترین قدم بعدی چیست؛ این گفت‌وگو رایگان و محرمانه است.</p></div></li>
+              <li class="step rv" style="--d:.08s"><span class="step__num">۰۲</span><div class="step__body"><span class="step__eyebrow">قدم دوم</span><h3>ارزیابی اولیه و تشکیل پرونده</h3><p>در بدو ورود، وضعیت جسمی و روانی مراجع ارزیابی می‌شود و پرونده درمانی او تشکیل می‌شود تا برنامه درمان متناسب با شرایط خودش باشد.</p></div></li>
+              <li class="step rv" style="--d:.16s"><span class="step__num">۰۳</span><div class="step__body"><span class="step__eyebrow">قدم سوم</span><h3>دوره اقامتی و درمان</h3><p>سم‌زدایی، مشاوره فردی و گروهی، برنامه ۱۲ قدم، ورزش و آموزش مهارت‌های زندگی در کنار هم و در محیطی آرام و امن پیش می‌روند.</p></div></li>
+              <li class="step rv" style="--d:.24s"><span class="step__num">۰۴</span><div class="step__body"><span class="step__eyebrow">قدم چهارم</span><h3>ترخیص و پیگیری</h3><p>پس از پایان دوره، پیگیری و حمایت ادامه دارد تا بازگشت به خانه و جامعه با اطمینان بیشتری همراه باشد و از بازگشت به مصرف پیشگیری شود.</p></div></li>
             </ol>
           </div>
         </section>
 
-        <section class="x-sec" id="why" data-nav="چرا ما">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">چرا طلوع مهر</p>
+        <section class="sec" id="why" data-nav="چرا ما">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">چرا طلوع مهر</p>
               <h2>جایی که با احترام شنیده می‌شوید.</h2>
             </div>
-            <ul class="x-why">
-              <li class="x-reveal"><span class="x-why__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="x-why__text"><b>محیط آرام و امن</b><small>فضایی بدون تنش برای تمرکز بر بهبودی</small></span></li>
-              <li class="x-reveal" style="--d: 0.06s"><span class="x-why__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="x-why__text"><b>پرسنل محترم و دلسوز</b><small>برخوردی انسانی و بدون قضاوت</small></span></li>
-              <li class="x-reveal" style="--d: 0.12s"><span class="x-why__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="x-why__text"><b>حفظ کامل حریم خصوصی</b><small>اطلاعات مراجعان و خانواده‌ها محرمانه می‌ماند</small></span></li>
-              <li class="x-reveal"><span class="x-why__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="x-why__text"><b>پذیرش شبانه‌روزی</b><small>حتی در روزهای تعطیل</small></span><span class="x-tag">همین حالا</span></li>
-              <li class="x-reveal" style="--d: 0.06s"><span class="x-why__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="x-why__text"><b>مجوز رسمی بهزیستی</b><small>فعالیت قانونی و تحت نظارت</small></span></li>
+            <ul class="why">
+              <li class="rv"><span class="why__check" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="why__text"><b>محیط آرام و امن</b><small>فضایی بدون تنش برای تمرکز بر بهبودی</small></span></li>
+              <li class="rv" style="--d:.06s"><span class="why__check" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="why__text"><b>پرسنل محترم و دلسوز</b><small>برخوردی انسانی و بدون قضاوت</small></span></li>
+              <li class="rv" style="--d:.12s"><span class="why__check" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="why__text"><b>حفظ کامل حریم خصوصی</b><small>اطلاعات مراجعان و خانواده‌ها محرمانه می‌ماند</small></span></li>
+              <li class="rv"><span class="why__check" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="why__text"><b>پذیرش شبانه‌روزی</b><small>حتی در روزهای تعطیل</small></span><span class="tag">همین حالا</span></li>
+              <li class="rv" style="--d:.06s"><span class="why__check" aria-hidden="true"><svg><use href="#i-check"/></svg></span><span class="why__text"><b>مجوز رسمی بهزیستی</b><small>فعالیت قانونی و تحت نظارت</small></span></li>
             </ul>
           </div>
         </section>
 
-        <section class="x-sec x-sec--alt" id="space" data-nav="فضای مرکز">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">فضای مرکز</p>
+        <section class="sec sec--alt" id="space" data-nav="فضای مرکز">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">فضای مرکز</p>
               <h2>فضایی آرام، سرسبز و پاکیزه برای بهبودی.</h2>
-              <p class="x-sub">برای دیدن تصویر بزرگ‌تر، روی آن بزنید.</p>
+              <p class="lead">برای دیدن تصویر بزرگ‌تر، روی آن بزنید.</p>
             </div>
-            <ul class="x-space">
-              <li class="x-reveal"><figure class="x-shot"><button type="button" aria-label="بزرگ‌نمایی: نمای ساختمان کمپ شهرام"><img src="tolou_building.jpg" alt="نمای ساختمان کمپ شهرام – موسسه طلوع مهر ملایر (کمپ شهرام)" width="1080" height="1080" loading="lazy" /></button><figcaption>نمای ساختمان کمپ شهرام</figcaption></figure></li>
-              <li class="x-reveal" style="--d: 0.08s"><figure class="x-shot"><button type="button" aria-label="بزرگ‌نمایی: حیاط و حوض"><img src="tolou_yard1.jpg" alt="حیاط و حوض – موسسه طلوع مهر ملایر (کمپ شهرام)" width="1080" height="1080" loading="lazy" /></button><figcaption>حیاط و حوض</figcaption></figure></li>
-              <li class="x-reveal"><figure class="x-shot"><button type="button" aria-label="بزرگ‌نمایی: فضای سبز محوطه"><img src="tolou_yard2.jpg" alt="فضای سبز محوطه – موسسه طلوع مهر ملایر (کمپ شهرام)" width="1080" height="1080" loading="lazy" /></button><figcaption>فضای سبز محوطه</figcaption></figure></li>
-              <li class="x-reveal" style="--d: 0.08s"><figure class="x-shot"><button type="button" aria-label="بزرگ‌نمایی: اتاق پزشک و معاینه"><img src="tolou_doctor.jpg" alt="اتاق پزشک و معاینه در موسسه طلوع مهر" width="1400" height="764" loading="lazy" /></button><figcaption>اتاق پزشک و معاینه</figcaption></figure></li>
-              <li class="x-reveal"><figure class="x-shot"><button type="button" aria-label="بزرگ‌نمایی: خوابگاه"><img src="tolou_dorm.jpg" alt="خوابگاه – موسسه طلوع مهر ملایر (کمپ شهرام)" width="1080" height="1080" loading="lazy" /></button><figcaption>خوابگاه</figcaption></figure></li>
-              <li class="x-reveal" style="--d: 0.08s"><figure class="x-shot"><button type="button" aria-label="بزرگ‌نمایی: سالن غذاخوری"><img src="tolou_dining.jpg" alt="سالن غذاخوری – موسسه طلوع مهر ملایر (کمپ شهرام)" width="1080" height="1080" loading="lazy" /></button><figcaption>سالن غذاخوری</figcaption></figure></li>
+            <ul class="bento">
+              <li class="shot shot--big shot--wide rv rv--img"><figure style="margin:0;height:100%"><button type="button" aria-label="بزرگ‌نمایی: نمای ساختمان کمپ شهرام" data-full="img/building-1080.webp" data-full-jpg="tolou_building.jpg"><picture><source type="image/webp" srcset="img/building-560.webp 560w, img/building-1080.webp 1080w" sizes="(min-width: 900px) 50vw, 50vw" /><img src="img/building-560.jpg" alt="نمای ساختمان کمپ شهرام – موسسه طلوع مهر ملایر (کمپ شهرام)" width="560" height="560" loading="lazy" decoding="async" /></picture></button><figcaption>نمای ساختمان کمپ شهرام</figcaption></figure></li>
+              <li class="shot  rv rv--img" style="--d:.08s"><figure style="margin:0;height:100%"><button type="button" aria-label="بزرگ‌نمایی: حیاط و حوض" data-full="img/yard1-1080.webp" data-full-jpg="tolou_yard1.jpg"><picture><source type="image/webp" srcset="img/yard1-560.webp 560w, img/yard1-1080.webp 1080w" sizes="(min-width: 900px) 50vw, 50vw" /><img src="img/yard1-560.jpg" alt="حیاط و حوض – موسسه طلوع مهر ملایر (کمپ شهرام)" width="560" height="560" loading="lazy" decoding="async" /></picture></button><figcaption>حیاط و حوض</figcaption></figure></li>
+              <li class="shot  rv rv--img"><figure style="margin:0;height:100%"><button type="button" aria-label="بزرگ‌نمایی: فضای سبز محوطه" data-full="img/yard2-1080.webp" data-full-jpg="tolou_yard2.jpg"><picture><source type="image/webp" srcset="img/yard2-560.webp 560w, img/yard2-1080.webp 1080w" sizes="(min-width: 900px) 50vw, 50vw" /><img src="img/yard2-560.jpg" alt="فضای سبز محوطه – موسسه طلوع مهر ملایر (کمپ شهرام)" width="560" height="560" loading="lazy" decoding="async" /></picture></button><figcaption>فضای سبز محوطه</figcaption></figure></li>
+              <li class="shot shot--wide rv rv--img" style="--d:.08s"><figure style="margin:0;height:100%"><button type="button" aria-label="بزرگ‌نمایی: اتاق پزشک و معاینه" data-full="img/doctor-1080.webp" data-full-jpg="tolou_doctor.jpg"><picture><source type="image/webp" srcset="img/doctor-560.webp 560w, img/doctor-1080.webp 1080w" sizes="(min-width: 900px) 50vw, 50vw" /><img src="img/doctor-560.jpg" alt="اتاق پزشک و معاینه در موسسه طلوع مهر" width="560" height="306" loading="lazy" decoding="async" /></picture></button><figcaption>اتاق پزشک و معاینه</figcaption></figure></li>
+              <li class="shot shot--wide2 rv rv--img"><figure style="margin:0;height:100%"><button type="button" aria-label="بزرگ‌نمایی: خوابگاه" data-full="img/dorm-1080.webp" data-full-jpg="tolou_dorm.jpg"><picture><source type="image/webp" srcset="img/dorm-560.webp 560w, img/dorm-1080.webp 1080w" sizes="(min-width: 900px) 50vw, 50vw" /><img src="img/dorm-560.jpg" alt="خوابگاه – موسسه طلوع مهر ملایر (کمپ شهرام)" width="560" height="560" loading="lazy" decoding="async" /></picture></button><figcaption>خوابگاه</figcaption></figure></li>
+              <li class="shot shot--wide2 rv rv--img" style="--d:.08s"><figure style="margin:0;height:100%"><button type="button" aria-label="بزرگ‌نمایی: سالن غذاخوری" data-full="img/dining-1080.webp" data-full-jpg="tolou_dining.jpg"><picture><source type="image/webp" srcset="img/dining-560.webp 560w, img/dining-1080.webp 1080w" sizes="(min-width: 900px) 50vw, 50vw" /><img src="img/dining-560.jpg" alt="سالن غذاخوری – موسسه طلوع مهر ملایر (کمپ شهرام)" width="560" height="560" loading="lazy" decoding="async" /></picture></button><figcaption>سالن غذاخوری</figcaption></figure></li>
             </ul>
           </div>
         </section>
 
-        <section class="x-sec" id="gallery" data-nav="گالری">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">گالری</p>
+        <section class="sec" id="gallery" data-nav="گالری">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">گالری</p>
               <h2>تازه‌ترین تصاویر از مرکز و برنامه‌ها.</h2>
-              <p class="x-sub">برای دیدن تصویر بزرگ‌تر، روی آن بزنید.</p>
+              <p class="lead">برای دیدن تصویر بزرگ‌تر، روی آن بزنید.</p>
             </div>
-            <ul class="x-masonry" id="x-gallery" aria-busy="true">
-              <li><div class="x-skel"></div></li>
-              <li><div class="x-skel"></div></li>
-              <li><div class="x-skel"></div></li>
+            <ul class="masonry" id="x-gallery" aria-busy="true">
+              <li><div class="skel"></div></li>
+              <li><div class="skel"></div></li>
+              <li><div class="skel"></div></li>
             </ul>
-            <div class="x-empty" id="x-gallery-empty" hidden>
+            <div class="empty" id="x-gallery-empty" hidden>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 9"/></svg>
               <p>به‌زودی تصاویر جدید اضافه می‌شود</p>
             </div>
           </div>
         </section>
 
-        <section class="x-sec x-sec--alt" id="files" data-nav="فایل‌ها">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">فایل‌ها و اطلاعیه‌ها</p>
+        <section class="sec sec--alt" id="files" data-nav="فایل‌ها">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">فایل‌ها و اطلاعیه‌ها</p>
               <h2>اطلاعیه‌ها و فایل‌های قابل دریافت.</h2>
             </div>
-            <ul class="x-files" id="x-files" aria-busy="true"></ul>
-            <div class="x-empty" id="x-files-empty" hidden>
+            <ul class="files" id="x-files" aria-busy="true"></ul>
+            <div class="empty" id="x-files-empty" hidden>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
               <p>فعلاً فایلی منتشر نشده است</p>
             </div>
           </div>
         </section>
 
-        <section class="x-sec" id="consult" data-nav="مشاوره">
-          <div class="x-wrap">
-            <div class="x-consult">
+        <section class="sec" id="consult" data-nav="مشاوره">
+          <div class="wrap">
+            <div class="consult">
               <div>
-                <div class="x-head x-reveal">
-                  <p class="x-eyebrow">مشاوره</p>
+                <div class="head rv">
+                  <p class="eyebrow">مشاوره</p>
                   <h2>لازم نیست تصمیم را تنها بگیرید.</h2>
                 </div>
-                <div class="x-prose x-reveal">
+                <div class="prose rv" style="--d:.08s">
                   <p>اگر خودتان یا یکی از عزیزانتان با اعتیاد درگیر است، با یک تماس می‌توانید شروع کنید. مشاوره تلفنی برای خانواده‌ها و افراد رایگان است و در آن به پرسش‌هایتان درباره ترک، دوره اقامتی و نقش خانواده پاسخ می‌دهیم.</p>
                   <p>در کنار آن، مشاوره حضوری فردی و خانوادگی در مرکز انجام می‌شود، و اگر برای پذیرش آماده‌اید، قدم‌به‌قدم شما را برای پذیرش راهنمایی می‌کنیم. همه گفت‌وگوها محرمانه است.</p>
                 </div>
               </div>
-              <div class="x-callcard x-reveal" style="--d: 0.1s">
+              <div class="callcard rv" style="--d:.12s">
                 <h3>همین حالا تماس بگیرید</h3>
                 <p>پذیرش و مشاوره شبانه‌روزی</p>
-                <a class="x-callcard__phone" href="tel:+989388650500"><small>تلفن تماس / موبایل</small><b class="x-num x-gold">۰۹۳۸۸۶۵۰۵۰۰</b></a><a class="x-num" href="tel:+989381889037" style="display:block;color:inherit;margin-top:4px">۰۹۳۸۱۸۸۹۰۳۷</a><a class="x-num" href="tel:+989185470500" style="display:block;color:inherit;margin-top:4px">۰۹۱۸۵۴۷۰۵۰۰</a><a class="x-num" href="tel:+988132228101" style="display:block;color:inherit;margin-top:4px">۰۸۱۳۲۲۲۸۱۰۱</a>
-                <a class="x-btn x-btn--gold" href="tel:+989388650500">تماس فوری</a>
-                <div class="x-social"><a class="x-soc x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg>واتساپ</a><a class="x-soc x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg>تلگرام</a></div>
+                <a class="callcard__main" href="tel:+989388650500"><small>تلفن تماس / موبایل</small><b class="num gold">۰۹۳۸۸۶۵۰۵۰۰</b></a>
+                <div class="phones">
+                  <a class="num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a>
+                  <a class="num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a>
+                  <a class="num" href="tel:+988132228101" style="grid-column:1/-1">۰۸۱۳۲۲۲۸۱۰۱</a>
+                </div>
+                <a class="btn btn--gold" href="tel:+989388650500"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>تماس فوری</a>
+                <div class="socials">
+                  <a class="btn btn--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>واتساپ</a>
+                  <a class="btn btn--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>تلگرام</a>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
-        <section class="x-sec x-sec--alt" id="faq" data-nav="سوالات">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">سوالات متداول</p>
+        <section class="sec sec--alt" id="faq" data-nav="سوالات">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">سوالات متداول</p>
               <h2>پاسخ پرسش‌هایی که بیشتر شنیده‌ایم.</h2>
             </div>
-            <div class="x-faq">
-              <details class="x-reveal"><summary>آیا مشاوره رایگان است؟</summary><p>بله، مشاوره تلفنی رایگان است. می‌توانید بدون هیچ تعهدی تماس بگیرید و سؤال‌هایتان را بپرسید.</p></details>
-              <details class="x-reveal" style="--d: 0.05s"><summary>ساعت پذیرش چیست؟</summary><p>پذیرش شبانه‌روزی است، حتی در روزهای تعطیل.</p></details>
-              <details class="x-reveal" style="--d: 0.1s"><summary>آیا اطلاعات محرمانه می‌ماند؟</summary><p>بله، حریم خصوصی مراجعان کاملاً حفظ می‌شود و اطلاعات شما و خانواده‌تان نزد ما محرمانه است.</p></details>
-              <details class="x-reveal" style="--d: 0.15s"><summary>خانواده چطور می‌تواند کمک کند؟</summary><p>با شرکت در جلسات آموزش خانواده. این جلسات کمک می‌کند خانواده نقش خود را در بهبودی بشناسد و همراهی مؤثرتری داشته باشد.</p></details>
+            <div class="faq">
+              <details class="rv"><summary>آیا مشاوره رایگان است؟</summary><p>بله، مشاوره تلفنی رایگان است. می‌توانید بدون هیچ تعهدی تماس بگیرید و سؤال‌هایتان را بپرسید.</p></details>
+              <details class="rv" style="--d:.05s"><summary>ساعت پذیرش چیست؟</summary><p>پذیرش شبانه‌روزی است، حتی در روزهای تعطیل.</p></details>
+              <details class="rv" style="--d:.1s"><summary>آیا اطلاعات محرمانه می‌ماند؟</summary><p>بله، حریم خصوصی مراجعان کاملاً حفظ می‌شود و اطلاعات شما و خانواده‌تان نزد ما محرمانه است.</p></details>
+              <details class="rv" style="--d:.15s"><summary>خانواده چطور می‌تواند کمک کند؟</summary><p>با شرکت در جلسات آموزش خانواده. این جلسات کمک می‌کند خانواده نقش خود را در بهبودی بشناسد و همراهی مؤثرتری داشته باشد.</p></details>
             </div>
           </div>
         </section>
 
-        <section class="x-sec" id="contact" data-nav="تماس">
-          <div class="x-wrap">
-            <div class="x-head x-reveal">
-              <p class="x-eyebrow">تماس و آدرس</p>
+        <section class="sec" id="contact" data-nav="تماس">
+          <div class="wrap">
+            <div class="head rv">
+              <p class="eyebrow">تماس و آدرس</p>
               <h2>درهای ما شبانه‌روز باز است.</h2>
-              <p class="x-sub">ملایر، میدان نیروی انتظامی، کوچه کمپ</p>
+              <p class="lead">ملایر، میدان نیروی انتظامی، کوچه کمپ</p>
             </div>
-            <div class="x-contact">
-              <div class="x-info x-reveal">
+            <div class="contact">
+              <div class="info rv">
                 <dl>
-                  <div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a></dd></div><div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a></dd></div><div class="x-info__row"><dt>موبایل</dt><dd><a class="x-num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a></dd></div><div class="x-info__row"><dt>تلفن دفتر</dt><dd><a class="x-num" href="tel:+988132228101">۰۸۱۳۲۲۲۸۱۰۱</a></dd></div>
-                  <div class="x-info__row"><dt>شنبه تا پنج‌شنبه</dt><dd>شبانه‌روزی</dd></div>
-                  <div class="x-info__row"><dt>جمعه</dt><dd>۸ صبح تا ۱۲ شب</dd></div>
+                  <div class="info__row"><dt>موبایل</dt><dd><a class="num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a></dd></div>
+                  <div class="info__row"><dt>موبایل</dt><dd><a class="num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a></dd></div>
+                  <div class="info__row"><dt>موبایل</dt><dd><a class="num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a></dd></div>
+                  <div class="info__row"><dt>تلفن دفتر</dt><dd><a class="num" href="tel:+988132228101">۰۸۱۳۲۲۲۸۱۰۱</a></dd></div>
+                  <div class="info__row"><dt>شنبه تا پنج‌شنبه</dt><dd>شبانه‌روزی</dd></div>
+                  <div class="info__row"><dt>جمعه</dt><dd>۸ صبح تا ۱۲ شب</dd></div>
                 </dl>
-                <p class="x-info__addr"><svg class="x-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>آدرس: ملایر، میدان نیروی انتظامی، کوچه کمپ</p>
-                <a class="x-btn x-btn--gold" href="tel:+989388650500">تماس فوری</a>
-                <div class="x-social"><a class="x-soc x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg>واتساپ</a><a class="x-soc x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg>تلگرام</a></div>
+                <p class="info__addr"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>آدرس: ملایر، میدان نیروی انتظامی، کوچه کمپ</p>
+                <a class="btn btn--gold" href="tel:+989388650500"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>تماس فوری</a>
+                <div class="socials">
+                  <a class="btn btn--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>واتساپ</a>
+                  <a class="btn btn--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg>تلگرام</a>
+                </div>
               </div>
-              <div class="x-mapcard x-reveal" style="--d: 0.1s">
-                <figure class="map" aria-label="موقعیت موسسه طلوع مهر">
-                  <a class="map__pin" href="#contact" data-address="Niroye Entezami Square, Malayer, Hamadan, Iran">۱<span class="map__label">موسسه طلوع مهر</span></a>
-                  <small class="map__credit">© OpenStreetMap contributors, OpenFreeMap</small>
+              <div class="mapcard rv" style="--d:.1s">
+                <figure class="mapbox" id="x-map" aria-label="نقشه موقعیت موسسه طلوع مهر، میدان نیروی انتظامی ملایر" data-src="https://www.openstreetmap.org/export/embed.html?bbox=48.7812%2C34.2843%2C48.7932%2C34.2906&amp;layer=mapnik&amp;marker=34.28749%2C48.78722">
+                  <div class="mapbox__ph"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>موسسه طلوع مهر · میدان نیروی انتظامی، ملایر</span></div>
                 </figure>
+                <div class="maplinks">
+                  <a href="https://neshan.org/maps/@34.287489,48.787217,16.0z,0.0p" target="_blank" rel="noopener">نشان</a>
+                  <a href="https://balad.ir/location?latitude=34.287489&amp;longitude=48.787217&amp;zoom=16" target="_blank" rel="noopener">بلد</a>
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=34.287489%2C48.787217" target="_blank" rel="noopener">گوگل مپ</a>
+                </div>
+                <p class="mapnote">نشانگر روی میدان نیروی انتظامی است؛ مرکز در کوچه کمپ قرار دارد. © OpenStreetMap contributors</p>
               </div>
             </div>
           </div>
         </section>
       </main>
 
-      <footer class="x-foot">
-        <div class="x-wrap x-foot__grid">
-          <a class="x-brand" href="#top"><span class="x-brand__mark" aria-hidden="true">ط</span>موسسه طلوع مهر ملایر</a>
-          <p>© موسسه طلوع مهر (کمپ شهرام) – ملایر · تلفن‌ها: <a class="x-num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a> · <a class="x-num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a> · <a class="x-num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a> · <a class="x-num" href="tel:+988132228101">۰۸۱۳۲۲۲۸۱۰۱</a> · <a href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener">واتساپ</a> · <a href="https://t.me/+989388650500" target="_blank" rel="noopener">تلگرام</a></p>
-          <nav class="x-foot__nav" aria-label="بازگشت به بخش‌ها">
+      <footer class="foot">
+        <div class="wrap foot__grid">
+          <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true">ط</span><span>موسسه طلوع مهر ملایر<small>کمپ شهرام</small></span></a>
+          <p>© موسسه طلوع مهر (کمپ شهرام) – ملایر · تلفن‌ها: <a class="num" href="tel:+989388650500">۰۹۳۸۸۶۵۰۵۰۰</a> · <a class="num" href="tel:+989381889037">۰۹۳۸۱۸۸۹۰۳۷</a> · <a class="num" href="tel:+989185470500">۰۹۱۸۵۴۷۰۵۰۰</a> · <a class="num" href="tel:+988132228101">۰۸۱۳۲۲۲۸۱۰۱</a> · <a href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener">واتساپ</a> · <a href="https://t.me/+989388650500" target="_blank" rel="noopener">تلگرام</a></p>
+          <nav aria-label="بازگشت به بخش‌ها">
             <a href="#top">بالای صفحه</a><a href="#about">درباره ما</a><a href="#services">خدمات</a><a href="#team">کادر درمان</a><a href="#admission">پذیرش</a><a href="#why">چرا ما</a><a href="#space">فضای مرکز</a><a href="#gallery">گالری</a><a href="#files">فایل‌ها</a><a href="#consult">مشاوره</a><a href="#faq">سوالات</a><a href="#contact">تماس</a>
           </nav>
         </div>
       </footer>
 
-      <div class="x-float"><a class="x-float__b x-soc--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener" aria-label="واتساپ ۰۹۳۸۸۶۵۰۵۰۰"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.96 1.36-.5.05-.97.23-3.28-.68-2.78-1.1-4.55-3.95-4.68-4.13-.14-.18-1.12-1.49-1.12-2.84s.71-2.02.96-2.29c.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.8.86-1.07.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.46.2.52.32.07.11.07.66-.17 1.34z"/></svg></a><a class="x-float__b x-soc--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener" aria-label="تلگرام ۰۹۳۸۸۶۵۰۵۰۰"><svg class="x-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.79.84l-4.94-3.64-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.65.21 1.39 1.5z"/></svg></a></div>
-      <a class="x-fab" href="tel:+989388650500" aria-label="تماس فوری: ۰۹۳۸۸۶۵۰۵۰۰"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+      <div class="float" id="x-float">
+        <a class="float__b float__b--tg" href="https://t.me/+989388650500" target="_blank" rel="noopener" aria-label="تلگرام ۰۹۳۸۸۶۵۰۵۰۰"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg></a>
+        <a class="float__b float__b--wa" href="https://wa.me/989388650500?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A7%D8%B2%20%D8%B3%D8%A7%DB%8C%D8%AA%20%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85" target="_blank" rel="noopener" aria-label="واتساپ ۰۹۳۸۸۶۵۰۵۰۰"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        <a class="fab" href="tel:+989388650500" aria-label="تماس فوری: ۰۹۳۸۸۶۵۰۵۰۰"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+      </div>
 
-      <dialog class="x-lightbox" id="x-lightbox" aria-label="نمایش تصویر">
+      <dialog class="lb" id="x-lightbox" aria-label="نمایش تصویر">
         <img id="x-lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
-        <p class="x-lightbox__cap" id="x-lb-cap"></p>
-        <div class="x-lightbox__bar">
+        <p class="lb__cap" id="x-lb-cap"></p>
+        <div class="lb__bar">
           <button type="button" id="x-lb-prev" aria-label="تصویر قبلی">›</button>
           <button type="button" id="x-lb-close">بستن</button>
           <button type="button" id="x-lb-next" aria-label="تصویر بعدی">‹</button>
         </div>
       </dialog>
     </div>
-    <script src="hark.js"></script>
-    <script src="hark-map.js"></script>
     <script>
       (function () {
+        "use strict";
         var root = document.documentElement;
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+        var FA = "۰۱۲۳۴۵۶۷۸۹";
+        function fa(s) { return String(s).replace(/[0-9]/g, function (d) { return FA[+d]; }); }
 
-        /* ---- Theme: dark luxury by default, light calm on toggle ---- */
+        /* ---- Theme: dark by default, light on toggle, remembered ---- */
         var themeBtn = document.getElementById("x-theme");
         var themeColor = document.getElementById("x-theme-color");
         function applyTheme(t) {
           window.xTheme = t;
           root.setAttribute("data-theme", t);
           themeBtn.setAttribute("aria-label", t === "dark" ? "تغییر به حالت روشن" : "تغییر به حالت تیره");
-          if (themeColor) themeColor.setAttribute("content", t === "dark" ? "#0d0d0f" : "#faf8f3");
+          if (themeColor) themeColor.setAttribute("content", t === "dark" ? "#0a1120" : "#f8f2e8");
         }
         applyTheme(window.xTheme === "light" ? "light" : "dark");
         themeBtn.addEventListener("click", function () {
           var next = window.xTheme === "dark" ? "light" : "dark";
-          applyTheme(next);
+          if (document.startViewTransition && !reduce.matches) document.startViewTransition(function () { applyTheme(next); });
+          else applyTheme(next);
           try { if (window.localStorage) localStorage.setItem("tolou-theme", next); } catch (e) {}
         });
 
-        /* ---- Nav, mobile menu and current section ---- */
+        /* ---- Header, mobile menu, smooth anchors ---- */
         var header = document.getElementById("x-nav");
         var menu = document.getElementById("x-menu");
         var burger = document.getElementById("x-burger");
         var closeBtn = document.getElementById("x-close");
-        var links = [].slice.call(document.querySelectorAll(".x-nav__item, .x-menu__list a"));
-        var ids = ["about", "services", "team", "admission", "space", "gallery", "files", "consult", "faq", "contact"];
-        var targets = ids.map(function (id) { return document.getElementById(id); });
+        var floatEl = document.getElementById("x-float");
 
-        function goTo(id) {
-          var el = id === "top" ? null : document.getElementById(id);
-          var y = el ? el.getBoundingClientRect().top + window.scrollY - header.offsetHeight - 20 : 0;
-          window.scrollTo({ top: Math.max(0, y), behavior: reduce.matches ? "auto" : "smooth" });
-          try { history.replaceState(null, "", "#" + id); } catch (e) {}
-        }
         function openMenu() {
           menu.removeAttribute("inert");
           menu.classList.add("is-open");
           burger.setAttribute("aria-expanded", "true");
-          document.body.classList.add("x-locked");
-          setTimeout(function () { closeBtn.focus(); }, 60);
+          root.classList.add("locked");
+          setTimeout(function () { closeBtn.focus({ preventScroll: true }); }, 60);
         }
         function closeMenu(returnFocus) {
           if (!menu.classList.contains("is-open")) return;
           menu.classList.remove("is-open");
           menu.setAttribute("inert", "");
           burger.setAttribute("aria-expanded", "false");
-          document.body.classList.remove("x-locked");
-          if (returnFocus) burger.focus();
+          root.classList.remove("locked");
+          if (returnFocus) burger.focus({ preventScroll: true });
         }
         burger.addEventListener("click", openMenu);
         closeBtn.addEventListener("click", function () { closeMenu(true); });
@@ -863,55 +863,110 @@
             else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
           }
         });
-        window.matchMedia("(min-width: 1240px)").addEventListener("change", function (m) { if (m.matches) closeMenu(false); });
+        var wide = window.matchMedia("(min-width: 1200px)");
+        var onWide = function (m) { if (m.matches) closeMenu(false); };
+        if (wide.addEventListener) wide.addEventListener("change", onWide); else if (wide.addListener) wide.addListener(onWide);
 
+        function goTo(id) {
+          var el = id === "top" ? null : document.getElementById(id);
+          var y = el ? el.getBoundingClientRect().top + window.pageYOffset - header.offsetHeight - 20 : 0;
+          window.scrollTo({ top: Math.max(0, y), behavior: reduce.matches ? "auto" : "smooth" });
+          try { history.replaceState(null, "", "#" + id); } catch (e) {}
+        }
         [].slice.call(document.querySelectorAll('a[href^="#"]')).forEach(function (a) {
-          if (a.classList.contains("map__pin")) return;
           a.addEventListener("click", function (e) {
             var id = a.getAttribute("href").slice(1);
             if (!id || (id !== "top" && !document.getElementById(id))) return;
             e.preventDefault();
             var wasOpen = menu.classList.contains("is-open");
             closeMenu(false);
-            setTimeout(function () { goTo(id); }, wasOpen ? 30 : 0);
+            if (wasOpen) requestAnimationFrame(function () { requestAnimationFrame(function () { goTo(id); }); });
+            else goTo(id);
           });
         });
 
-        var current = null;
-        function update() {
-          var line = header.getBoundingClientRect().bottom + 80;
-          var active = null;
-          targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) active = ids[i]; });
-          if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = "contact";
-          if (active === current) return;
-          current = active;
+        /* ---- Current section in the nav (IntersectionObserver, no scroll reads) ---- */
+        var links = [].slice.call(document.querySelectorAll(".nav a, .menu__list a"));
+        function setCurrent(id) {
           links.forEach(function (a) {
-            if (a.getAttribute("href") === "#" + active) a.setAttribute("aria-current", "true");
+            if (id && a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "true");
             else a.removeAttribute("aria-current");
           });
         }
-        var ticking = false;
-        window.addEventListener("scroll", function () {
-          if (ticking) return;
-          ticking = true;
-          requestAnimationFrame(function () { ticking = false; update(); });
-        }, { passive: true });
-        window.addEventListener("resize", update);
-        update();
+        if ("IntersectionObserver" in window) {
+          var secIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) { if (en.isIntersecting) setCurrent(en.target.id || ""); });
+          }, { rootMargin: "-45% 0px -50% 0px" });
+          [].slice.call(document.querySelectorAll("main > section")).forEach(function (s) { secIO.observe(s); });
+        }
 
-        /* ---- Fade and slide in on scroll ---- */
+        /* ---- Scroll: header shadow, floating buttons, hero parallax (transform only, rAF) ---- */
+        var media = document.getElementById("x-hero-media");
+        var hero = media ? media.parentNode : null;
+        var heroH = hero ? hero.offsetHeight : 800;
+        var lastY = -1, ticking = false, scrolled = null, shown = null, nearContact = false;
+        /* the floating buttons step aside while the contact section (which has the same buttons) is on screen */
+        var contactSec = document.getElementById("contact");
+        if (contactSec && "IntersectionObserver" in window) {
+          new IntersectionObserver(function (en) {
+            nearContact = en[0].isIntersecting; lastY = -1; frame();
+          }, { threshold: 0.12 }).observe(contactSec);
+        }
+        function frame() {
+          ticking = false;
+          var y = window.pageYOffset;
+          if (y === lastY) return;
+          lastY = y;
+          var s = y > 24;
+          if (s !== scrolled) { scrolled = s; header.classList.toggle("is-scrolled", s); }
+          var f = y > heroH * 0.55 && !nearContact;
+          if (f !== shown) { shown = f; floatEl.classList.toggle("show", f); }
+          if (media && !reduce.matches && y < heroH * 1.1) {
+            media.style.transform = "translate3d(0," + (y * 0.28).toFixed(1) + "px,0)";
+          }
+        }
+        window.addEventListener("scroll", function () {
+          if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+        }, { passive: true });
+        window.addEventListener("resize", function () { heroH = hero ? hero.offsetHeight : 800; lastY = -1; frame(); }, { passive: true });
+        frame();
+
+        /* ---- Reveal on scroll ---- */
         var io = null;
         if ("IntersectionObserver" in window && !reduce.matches) {
           io = new IntersectionObserver(function (entries) {
             entries.forEach(function (en) {
-              if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
+              if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
             });
-          }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+          }, { rootMargin: "0px 0px -8% 0px", threshold: 0.06 });
         }
-        function reveal(el) { if (io) io.observe(el); else el.classList.add("is-in"); }
-        [].slice.call(document.querySelectorAll(".x-reveal")).forEach(reveal);
+        function reveal(el) { if (io) io.observe(el); else el.classList.add("in"); }
+        [].slice.call(document.querySelectorAll(".rv")).forEach(reveal);
+
+        /* ---- Map: OpenStreetMap loads only when the contact section comes near ---- */
+        var mapBox = document.getElementById("x-map");
+        function loadMap() {
+          if (!mapBox || mapBox.querySelector("iframe")) return;
+          var f = document.createElement("iframe");
+          f.title = "نقشه موقعیت موسسه طلوع مهر";
+          f.loading = "lazy";
+          f.referrerPolicy = "no-referrer-when-downgrade";
+          f.addEventListener("load", function () { f.classList.add("ok"); });
+          f.src = mapBox.getAttribute("data-src");
+          mapBox.appendChild(f);
+        }
+        if (mapBox) {
+          if ("IntersectionObserver" in window) {
+            var mapIO = new IntersectionObserver(function (en) {
+              if (en[0].isIntersecting) { mapIO.disconnect(); loadMap(); }
+            }, { rootMargin: "400px 0px" });
+            mapIO.observe(mapBox);
+          } else loadMap();
+        }
 
         /* ---- Lightbox shared by the centre photos and the gallery ---- */
+        var webp = false;
+        try { webp = document.createElement("canvas").toDataURL("image/webp").indexOf("data:image/webp") === 0; } catch (e) {}
         var box = document.getElementById("x-lightbox");
         var big = document.getElementById("x-lb-img");
         var cap = document.getElementById("x-lb-cap");
@@ -924,9 +979,9 @@
           big.alt = it.alt;
           cap.textContent = "";
           var t = document.createElement("span");
-          t.textContent = it.title || "";
+          t.textContent = it.title ? fa(it.title) : "";
           cap.appendChild(t);
-          if (it.date) { var d = document.createElement("small"); d.textContent = it.date; cap.appendChild(d); }
+          if (it.date) { var d = document.createElement("small"); d.textContent = fa(it.date); cap.appendChild(d); }
           var many = list.length > 1;
           document.getElementById("x-lb-prev").hidden = !many;
           document.getElementById("x-lb-next").hidden = !many;
@@ -945,19 +1000,19 @@
             if (e.key === "ArrowLeft") show(index + 1);
             if (e.key === "ArrowRight") show(index - 1);
           });
-          box.addEventListener("close", function () { if (opener) opener.focus(); });
+          box.addEventListener("close", function () { if (opener) opener.focus({ preventScroll: true }); });
         }
 
-        var spaceFigs = [].slice.call(document.querySelectorAll(".x-shot"));
+        var spaceFigs = [].slice.call(document.querySelectorAll(".shot"));
         var spaceList = spaceFigs.map(function (f) {
-          var img = f.querySelector("img");
-          return { src: img.getAttribute("src"), alt: img.alt, title: f.querySelector("figcaption").textContent };
+          var b = f.querySelector("button"), img = f.querySelector("img");
+          return { src: webp ? b.getAttribute("data-full") : b.getAttribute("data-full-jpg"), alt: img.alt, title: f.querySelector("figcaption").textContent };
         });
         spaceFigs.forEach(function (f, i) {
           f.querySelector("button").addEventListener("click", function (e) { openBox(spaceList, i, e.currentTarget); });
         });
 
-        /* ---- Dynamic data: gallery.json and files.json ---- */
+        /* ---- Dynamic data: gallery.json and files.json (written by the admin app; format unchanged) ---- */
         function safePath(s) { return typeof s === "string" && s.trim() !== "" && !/^\s*(javascript|data|vbscript):/i.test(s); }
         function loadList(file) {
           if (!window.fetch) return Promise.reject(new Error("no fetch"));
@@ -984,21 +1039,22 @@
           });
           lbItems.forEach(function (it, i) {
             var li = document.createElement("li");
-            li.className = "x-reveal";
+            li.className = "rv";
             li.style.setProperty("--d", (i % 3) * 0.06 + "s");
             var btn = document.createElement("button");
             btn.type = "button";
             btn.setAttribute("aria-label", "بزرگ‌نمایی: " + (it.title || "تصویر گالری"));
             var img = document.createElement("img");
             img.loading = "lazy";
+            img.decoding = "async";
             img.alt = it.alt;
             img.src = it.src;
             btn.appendChild(img);
             if (it.title || it.date) {
               var c = document.createElement("span");
-              c.className = "x-masonry__cap";
-              if (it.title) { var b = document.createElement("b"); b.textContent = it.title; c.appendChild(b); }
-              if (it.date) { var s = document.createElement("small"); s.textContent = it.date; c.appendChild(s); }
+              c.className = "masonry__cap";
+              if (it.title) { var b = document.createElement("b"); b.textContent = fa(it.title); c.appendChild(b); }
+              if (it.date) { var s = document.createElement("small"); s.textContent = fa(it.date); c.appendChild(s); }
               btn.appendChild(c);
             }
             btn.addEventListener("click", function (e) { openBox(lbItems, i, e.currentTarget); });
@@ -1013,32 +1069,22 @@
         var filesEmpty = document.getElementById("x-files-empty");
         var typeNames = { PDF: "سند PDF", DOC: "سند Word", DOCX: "سند Word", XLS: "فایل Excel", XLSX: "فایل Excel", PPT: "ارائه", PPTX: "ارائه", ZIP: "فایل فشرده", RAR: "فایل فشرده", JPG: "تصویر", JPEG: "تصویر", PNG: "تصویر", WEBP: "تصویر", MP3: "فایل صوتی", MP4: "ویدیو", TXT: "متن" };
         var svgNS = "http://www.w3.org/2000/svg";
-        function docIcon() {
+        function mkSvg(box, paths) {
           var svg = document.createElementNS(svgNS, "svg");
-          svg.setAttribute("viewBox", "0 0 52 62");
+          svg.setAttribute("viewBox", box);
           svg.setAttribute("fill", "none");
           svg.setAttribute("aria-hidden", "true");
-          var p1 = document.createElementNS(svgNS, "path");
-          p1.setAttribute("d", "M8 1.5h24l18.5 18.5V56A4.5 4.5 0 0 1 46 60.5H8A4.5 4.5 0 0 1 3.5 56V6A4.5 4.5 0 0 1 8 1.5z");
-          p1.setAttribute("stroke", "currentColor"); p1.setAttribute("stroke-width", "1.5");
-          var p2 = document.createElementNS(svgNS, "path");
-          p2.setAttribute("d", "M32 1.5V16a4 4 0 0 0 4 4h14.5");
-          p2.setAttribute("stroke", "currentColor"); p2.setAttribute("stroke-width", "1.5");
-          svg.appendChild(p1); svg.appendChild(p2);
+          paths.forEach(function (d) {
+            var p = document.createElementNS(svgNS, "path");
+            p.setAttribute("d", d[0]);
+            p.setAttribute("stroke", "currentColor"); p.setAttribute("stroke-width", d[1]);
+            p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+            svg.appendChild(p);
+          });
           return svg;
         }
-        function dlIcon() {
-          var svg = document.createElementNS(svgNS, "svg");
-          svg.setAttribute("viewBox", "0 0 24 24");
-          svg.setAttribute("fill", "none");
-          svg.setAttribute("aria-hidden", "true");
-          var p = document.createElementNS(svgNS, "path");
-          p.setAttribute("d", "M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14");
-          p.setAttribute("stroke", "currentColor"); p.setAttribute("stroke-width", "2");
-          p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
-          svg.appendChild(p);
-          return svg;
-        }
+        function docIcon() { return mkSvg("0 0 52 62", [["M8 1.5h24l18.5 18.5V56A4.5 4.5 0 0 1 46 60.5H8A4.5 4.5 0 0 1 3.5 56V6A4.5 4.5 0 0 1 8 1.5z", "1.5"], ["M32 1.5V16a4 4 0 0 0 4 4h14.5", "1.5"]]); }
+        function dlIcon() { return mkSvg("0 0 24 24", [["M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14", "2"]]); }
         function filesNone() { filesEl.innerHTML = ""; filesEl.hidden = true; filesEl.removeAttribute("aria-busy"); filesEmpty.hidden = false; }
         loadList("files.json").then(function (items) {
           if (!items.length) return filesNone();
@@ -1048,33 +1094,33 @@
             var ext = (path.lastIndexOf(".") > -1 ? path.slice(path.lastIndexOf(".") + 1) : "").toUpperCase().slice(0, 4);
             var title = typeof it.title === "string" && it.title ? it.title : path.split("/").pop();
             var li = document.createElement("li");
-            li.className = "x-reveal";
+            li.className = "rv";
             li.style.setProperty("--d", (i % 3) * 0.06 + "s");
             var a = document.createElement("a");
-            a.className = "x-file";
+            a.className = "file";
             a.href = it.src;
             a.setAttribute("download", "");
             a.target = "_blank";
             a.rel = "noopener";
             var icon = document.createElement("span");
-            icon.className = "x-file__icon";
+            icon.className = "file__icon";
             icon.appendChild(docIcon());
             var ex = document.createElement("span");
-            ex.className = "x-file__ext";
+            ex.className = "file__ext";
             ex.textContent = ext || "FILE";
             icon.appendChild(ex);
             var body = document.createElement("span");
-            body.className = "x-file__body";
+            body.className = "file__body";
             var t = document.createElement("span");
-            t.className = "x-file__title";
+            t.className = "file__title";
             t.textContent = title;
             var m = document.createElement("span");
-            m.className = "x-file__meta";
+            m.className = "file__meta";
             var kind = typeNames[ext] || "فایل";
-            m.textContent = it.date ? kind + " · " + it.date : kind;
+            m.textContent = it.date ? kind + " · " + fa(it.date) : kind;
             body.appendChild(t); body.appendChild(m);
             var dl = document.createElement("span");
-            dl.className = "x-file__dl";
+            dl.className = "file__dl";
             dl.appendChild(dlIcon());
             a.setAttribute("aria-label", "دریافت: " + title);
             a.appendChild(icon); a.appendChild(body); a.appendChild(dl);
