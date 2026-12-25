@@ -396,6 +396,12 @@ button{font:inherit;color:inherit}
 .mapbox__ph svg{width:38px;height:38px;color:var(--accent)}
 .maplinks{display:flex;flex-wrap:wrap;gap:8px;padding:2px 4px 4px}
 .maplinks a{flex:1 1 120px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border-radius:14px;text-decoration:none;font-size:14px;font-weight:700;color:var(--ink);border:1px solid var(--line)}
+.mapshare{display:flex;flex-wrap:wrap;gap:8px;padding:6px 4px 6px}
+.mapshare__btn,.mapshare__wa{flex:1 1 150px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 16px;border-radius:14px;font:inherit;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer}
+.mapshare__btn{background:var(--accent,#d6b06c);color:#1a1305;border:0}
+.mapshare__btn .ico{width:18px;height:18px;fill:currentColor}
+.mapshare__wa{color:var(--ink);border:1px solid var(--line)}
+.mapshare__ok{flex-basis:100%;text-align:center;font-size:13px;color:var(--accent-text,#d6b06c)}
 .mapnote{padding:0 6px 4px;font-size:12.5px;color:var(--ink3)}
 
 /* footer */
@@ -771,6 +777,10 @@ button{font:inherit;color:inherit}
                   <a href="https://balad.ir/location?latitude=34.287489&amp;longitude=48.787217&amp;zoom=16" target="_blank" rel="noopener">بلد</a>
                   <a href="https://www.google.com/maps/search/?api=1&amp;query=34.287489%2C48.787217" target="_blank" rel="noopener">گوگل مپ</a>
                 </div>
+                <div class="mapshare">
+                  <button type="button" class="mapshare__btn" id="x-share-loc"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>ارسال لوکیشن</button>
+                  <a class="mapshare__wa" id="x-share-wa" href="https://wa.me/?text=%D9%85%D9%88%D8%B3%D8%B3%D9%87%20%D8%B7%D9%84%D9%88%D8%B9%20%D9%85%D9%87%D8%B1%20%D9%85%D9%84%D8%A7%DB%8C%D8%B1%20%28%DA%A9%D9%85%D9%BE%20%D8%B4%D9%87%D8%B1%D8%A7%D9%85%29%0A%D8%A2%D8%AF%D8%B1%D8%B3%3A%20%D9%85%D9%84%D8%A7%DB%8C%D8%B1%D8%8C%20%D9%85%DB%8C%D8%AF%D8%A7%D9%86%20%D9%86%DB%8C%D8%B1%D9%88%DB%8C%20%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D9%85%DB%8C%D8%8C%20%DA%A9%D9%88%DA%86%D9%87%20%DA%A9%D9%85%D9%BE%0A%D9%84%D9%88%DA%A9%DB%8C%D8%B4%D9%86%3A%20https%3A//www.google.com/maps/search/%3Fapi%3D1%26query%3D34.287489%252C48.787217%0A%D9%86%D8%B4%D8%A7%D9%86%3A%20https%3A//neshan.org/maps/%4034.287489%2C48.787217%2C16.0z%2C0.0p%0A%D8%AA%D9%85%D8%A7%D8%B3%3A%2009388650500" target="_blank" rel="noopener">ارسال در واتساپ</a>
+                </div>
                 <p class="mapnote">نشانگر روی میدان نیروی انتظامی است؛ مرکز در کوچه کمپ قرار دارد. © OpenStreetMap contributors</p>
               </div>
             </div>
@@ -1130,6 +1140,31 @@ button{font:inherit;color:inherit}
           });
           filesEl.removeAttribute("aria-busy");
         }).catch(filesNone);
+      })();
+
+      /* ---- Share location ---- */
+      (function () {
+        var btn = document.getElementById("x-share-loc");
+        if (!btn) return;
+        var url = "https://www.google.com/maps/search/?api=1&query=34.287489%2C48.787217";
+        var text = "موسسه طلوع مهر ملایر (کمپ شهرام)\nآدرس: ملایر، میدان نیروی انتظامی، کوچه کمپ\nتماس: 09388650500";
+        function note(s) {
+          var p = btn.parentNode.querySelector(".mapshare__ok");
+          if (!p) { p = document.createElement("p"); p.className = "mapshare__ok"; p.setAttribute("role", "status"); btn.parentNode.appendChild(p); }
+          p.textContent = s;
+        }
+        btn.addEventListener("click", function () {
+          if (navigator.share) {
+            navigator.share({ title: "لوکیشن موسسه طلوع مهر ملایر", text: text, url: url }).catch(function () {});
+            return;
+          }
+          var all = text + "\n" + url;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(all).then(function () { note("لوکیشن کپی شد؛ در هر پیام‌رسانی بفرستید."); }, function () { window.open(document.getElementById("x-share-wa").href, "_blank"); });
+          } else {
+            window.open(document.getElementById("x-share-wa").href, "_blank");
+          }
+        });
       })();
     </script>
   </body>
